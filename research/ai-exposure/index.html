@@ -3,18 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capability, Usage or Money? Measuring the AI exposure of jobs · Seif Jaber</title>
-<meta name="description" content="Which jobs are most exposed to AI depends on what you measure. This project compares AI capability, AI usage and AI startup investment on one network of occupations.">
+<title>Is your job exposed to AI? Capability vs usage in the skill network · Seif Jaber</title>
+<meta name="description" content="Look up any of 720 US occupations: how exposed it is to AI by what AI could do and by what people actually use it for, which key skills drive that, and which similar jobs are less exposed.">
 <link rel="canonical" href="https://seifjaber.com/research/ai-exposure/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Capability, Usage or Money? Measuring the AI exposure of jobs">
-<meta property="og:description" content="Three ways to measure AI exposure, compared on one occupation network you can explore.">
+<meta property="og:title" content="Is your job exposed to AI? Look it up in the skill network">
+<meta property="og:description" content="AI exposure clusters in the network of job skills. Capability scores leave 52% of exposed jobs with no low-exposure neighbour; usage scores, 28%.">
 <meta property="og:url" content="https://seifjaber.com/research/ai-exposure/">
+<meta property="og:image" content="https://seifjaber.com/research/ai-exposure/img/network-capability-usage.png">
+<meta name="citation_title" content="Capability or Usage? Does AI exposure cluster in the occupational skill network?">
+<meta name="citation_author" content="Jaber, Seif">
+<meta name="citation_publication_date" content="2026/12/09">
+<meta name="citation_technical_report_institution" content="Corvinus University of Budapest">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Capability or Usage? Does AI exposure cluster in the occupational skill network?",
+  "author": {"@type": "Person", "name": "Seif Jaber", "url": "https://seifjaber.com/"},
+  "datePublished": "2026-12-09",
+  "publisher": {"@type": "Organization", "name": "Corvinus University of Budapest"},
+  "about": ["AI exposure", "Skill relatedness", "Labour market", "Network science"],
+  "url": "https://seifjaber.com/research/ai-exposure/"
+}
+</script>
 </head>
 <body>
 
@@ -38,33 +55,34 @@
     <span class="tag tag-research">MSc thesis</span>
     <span class="tag tag-grey">Economic complexity</span>
     <span class="tag tag-grey">Network science</span>
-    <span class="tag tag-progress">In progress</span>
+    <span class="tag tag-progress">Part 1 results · thesis in progress</span>
   </div>
   <h1>Capability, Usage or Money?</h1>
-  <p class="lead">Which jobs are most exposed to AI depends on what you measure. This project compares three measures on one network of occupations, and shows where they agree and where they don't.</p>
+  <p class="lead">When AI takes over tasks, where can workers go? People usually move to jobs that need similar skills. This project asks whether AI-exposed jobs sit next to each other in that network of skills, closing those routes, and whether the answer depends on how you measure exposure.</p>
   <div class="meta">
     <div><span class="eyebrow">Author</span>Seif Jaber</div>
-    <div><span class="eyebrow">Status</span>In progress</div>
-    <div><span class="eyebrow">Updated</span>December 2026</div>
+    <div><span class="eyebrow">Programme</span>Social Data Science MSc, Corvinus University of Budapest</div>
+    <div><span class="eyebrow">Status</span>Part 1 done: capability vs usage</div>
+    <div><span class="eyebrow">Updated</span>9 December 2026</div>
   </div>
 </section>
 
 <!-- THREE MEASURES -->
 <section class="wrap row section" aria-label="The three measures" style="padding-bottom: 72px">
   <div class="measure">
-    <p class="eyebrow">Measure 1</p>
+    <p class="eyebrow">Measure 1 · Done</p>
     <h2>Capability</h2>
-    <p>What AI systems can technically do in a job's tasks.</p>
+    <p>What AI could do: the share of a job's tasks that GPT-4 could do much faster (Eloundou et al. 2024).</p>
   </div>
   <div class="measure">
-    <p class="eyebrow">Measure 2</p>
+    <p class="eyebrow">Measure 2 · Done</p>
     <h2>Usage</h2>
-    <p>What people actually use AI for at work.</p>
+    <p>What AI is actually used for: the share of a job's tasks that appear in real Claude conversations (Anthropic Economic Index, Feb 2025).</p>
   </div>
-  <div class="measure">
-    <p class="eyebrow">Measure 3</p>
+  <div class="measure measure-next">
+    <p class="eyebrow">Measure 3 · Next</p>
     <h2>Money</h2>
-    <p>Where startup investment in AI is going.</p>
+    <p>What AI startups are building for: startup investment by task (AISE). Added in the thesis.</p>
   </div>
 </section>
 
@@ -73,78 +91,219 @@
   <div class="wrap">
     <div class="section-head">
       <div style="flex: 1 1 520px; min-width: 0">
-        <h2>Explore the network</h2>
-        <p>Each dot is an occupation; lines connect related jobs. Switch the measure and see which parts of the labour market light up.</p>
+        <h2>Look up your job</h2>
+        <p>Type your occupation to see how exposed it is to AI under each measure, which of its key skills go with that exposure, and which jobs with similar skills are less exposed.</p>
       </div>
-      <span class="tag tag-progress">Sample data · real results coming</span>
     </div>
 
-    <div class="explorer">
-      <div class="controls">
-        <fieldset>
-          <legend class="eyebrow">Measure</legend>
-          <div class="segmented">
-            <button type="button" data-measure="cap" aria-pressed="true">Capability</button>
-            <button type="button" data-measure="use" aria-pressed="false">Usage</button>
-            <button type="button" data-measure="money" aria-pressed="false">Money</button>
-          </div>
-        </fieldset>
-        <div>
-          <label class="eyebrow" for="threshold" style="display: flex; justify-content: space-between"><span>Link strength ≥</span><span id="threshold-value" style="color: var(--ink)">0.35</span></label>
-          <input id="threshold" type="range" min="0" max="90" value="35">
-          <p class="hint">Higher keeps only the strongest links.</p>
-        </div>
-        <div>
-          <p class="eyebrow" style="margin-bottom: 8px">AI exposure</p>
-          <div class="legend-bar"><span style="background: #DCE2FB"></span><span style="background: #9AAAF0"></span><span style="background: #4F66E0"></span><span style="background: #1B2A9E"></span></div>
-          <div class="legend-ends"><span>Low</span><span>High</span></div>
-        </div>
+    <div class="lookup">
+      <div class="search">
+        <label class="eyebrow" for="job-search">Your occupation</label>
+        <input id="job-search" type="text" placeholder="e.g. accountant, nurse, translator" autocomplete="off"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="job-results">
+        <ul id="job-results" class="search-results" role="listbox" hidden></ul>
       </div>
-
-      <figure class="network-figure">
-        <div class="network">
-          <svg viewBox="0 0 100 60" aria-hidden="true">
-            <path id="links" d="M18 14L26 10M26 10L31 18M18 14L22 24M22 24L14 22M18 14L14 22M31 18L22 24M31 18L29 27M22 24L29 27M26 10L36 12M31 18L36 12M36 12L38 24M29 27L38 24M31 18L38 24M66 12L74 9M74 9L80 16M66 12L72 20M74 9L72 20M80 16L72 20M66 12L63 22M72 20L63 22M80 16L84 24M72 20L77 28M84 24L77 28M63 22L77 28M46 40L54 44M54 44L50 52M46 40L42 48M50 52L42 48M54 44L58 52M50 52L58 52M54 44L62 40M46 40L38 40M42 48L38 40M58 52L62 40M38 24L47 32M29 27L47 32M47 32L46 40M47 32L56 30M56 30L62 40M56 30L63 22M38 24L56 30M38 40L29 27" stroke="#9AA3B2" stroke-width="0.25" fill="none" style="stroke-opacity: 0.68"/>
-          </svg>
-          <span class="node" data-cap="3" data-use="3" data-money="2" style="left: 18%; top: 23.33%; width: 18px; height: 18px"></span>
-          <span class="node" data-cap="3" data-use="2" data-money="3" style="left: 26%; top: 16.67%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="2" data-use="1" data-money="3" style="left: 31%; top: 30.0%; width: 20px; height: 20px"></span>
-          <span class="node" data-cap="3" data-use="2" data-money="1" style="left: 22%; top: 40.0%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="2" data-use="1" data-money="1" style="left: 14%; top: 36.67%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="3" data-use="3" data-money="2" style="left: 29%; top: 45.0%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="2" data-use="3" data-money="3" style="left: 36%; top: 20.0%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="3" data-use="2" data-money="3" style="left: 38%; top: 40.0%; width: 18px; height: 18px"></span>
-          <span class="node" data-cap="1" data-use="0" data-money="3" style="left: 66%; top: 20.0%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="1" data-use="0" data-money="2" style="left: 74%; top: 15.0%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="0" data-use="0" data-money="3" style="left: 80%; top: 26.67%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="1" data-use="1" data-money="3" style="left: 72%; top: 33.33%; width: 20px; height: 20px"></span>
-          <span class="node" data-cap="1" data-use="0" data-money="2" style="left: 63%; top: 36.67%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="0" data-use="0" data-money="1" style="left: 84%; top: 40.0%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="0" data-use="0" data-money="2" style="left: 77%; top: 46.67%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="1" data-use="2" data-money="0" style="left: 46%; top: 66.67%; width: 18px; height: 18px"></span>
-          <span class="node" data-cap="0" data-use="1" data-money="0" style="left: 54%; top: 73.33%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="0" data-use="1" data-money="0" style="left: 50%; top: 86.67%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="1" data-use="2" data-money="0" style="left: 42%; top: 80.0%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="0" data-use="1" data-money="1" style="left: 58%; top: 86.67%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="2" data-use="2" data-money="1" style="left: 62%; top: 66.67%; width: 16px; height: 16px"></span>
-          <span class="node" data-cap="1" data-use="2" data-money="0" style="left: 38%; top: 66.67%; width: 14px; height: 14px"></span>
-          <span class="node" data-cap="2" data-use="3" data-money="2" style="left: 47%; top: 53.33%; width: 20px; height: 20px"></span>
-          <span class="node" data-cap="2" data-use="1" data-money="3" style="left: 56%; top: 50.0%; width: 18px; height: 18px"></span>
+      <fieldset class="measure-switch">
+        <legend class="eyebrow">Colour by</legend>
+        <div class="segmented">
+          <button type="button" data-measure="cap" aria-pressed="true">Capability</button>
+          <button type="button" data-measure="use" aria-pressed="false">Usage</button>
+          <button type="button" disabled title="Coming in the thesis">Money <small>soon</small></button>
         </div>
-        <figcaption>Showing: <strong id="measure-name">AI capability exposure</strong>. Sample data for now: the real network goes here once the results are in.</figcaption>
+      </fieldset>
+    </div>
+    <p class="examples" id="examples" hidden><span>Try:</span></p>
+
+    <div class="explorer">
+      <figure class="network-figure">
+        <div class="network network-real">
+          <svg id="net-svg" viewBox="-30 -30 1060 1060" aria-label="Skill network of 720 occupations, coloured by AI exposure" role="img">
+            <g id="links-all"></g>
+            <g id="links-near"></g>
+            <g id="links-route"></g>
+            <g id="nodes"></g>
+            <g id="labels"></g>
+          </svg>
+          <p id="net-status" class="net-status">Loading the network…</p>
+        </div>
+        <figcaption>
+          <div class="gradient-legend">
+            <span>Low</span><span class="gradient-bar" aria-hidden="true"></span><span>High</span>
+          </div>
+          <span>Exposure as a percentile rank among all <span id="job-count">720</span> jobs. Click any dot to select it.</span>
+          <button type="button" id="reset-view" class="link-button" hidden>Show the whole network</button>
+        </figcaption>
       </figure>
+
+      <aside id="job-panel" class="job-panel" aria-live="polite">
+        <p class="eyebrow">How to read this</p>
+        <h3>Each dot is a job</h3>
+        <p>Jobs are linked when they rely on the same key skills, so a link is a realistic move for a worker. Red jobs are highly exposed to AI, blue jobs much less.</p>
+        <p>Search for a job to zoom in on it and its skill neighbours, and to see its nearest lower-exposure job.</p>
+      </aside>
     </div>
   </div>
 </section>
 
-<!-- STATUS -->
-<section class="wrap" style="padding-top: 72px; padding-bottom: 88px">
-  <div class="notice">
-    <div>
-      <h2>The paper is in progress</h2>
-      <p>This page will grow into the full write-up: findings, figures, data and code, and a citation you can use. The explorer above will switch to the real network when the results are ready.</p>
+<!-- FINDINGS -->
+<section class="wrap" style="padding-top: 88px">
+  <div class="section-head">
+    <h2>What I found</h2>
+  </div>
+  <div class="row stats">
+    <div class="stat">
+      <p class="stat-number">0.78 <small>vs</small> 0.66</p>
+      <h3>AI exposure clusters in the skill network</h3>
+      <p>Exposed jobs are linked to other exposed jobs far more than chance predicts, for both capability (r = 0.78) and usage (r = 0.66). It is not just job families: shuffling exposure only within job families gives 0.55 and 0.43.</p>
+    </div>
+    <div class="stat">
+      <p class="stat-number">52% <small>vs</small> 28%</p>
+      <h3>The measure decides how many jobs look trapped</h3>
+      <p>Share of highly exposed jobs with no low-exposure skill neighbour: 94 of 180 under capability, 52 of 186 under usage. Capability scores nearly double it.</p>
+    </div>
+    <div class="stat">
+      <p class="stat-number">70% <small>→</small> 14%</p>
+      <h3>White-collar jobs are the most trapped</h3>
+      <p>Exposed business and financial jobs with no direct escape route, under capability versus usage. Office and admin: 60% → 25%. Under usage, education becomes the most trapped group (48%).</p>
     </div>
   </div>
+</section>
+
+<section class="wrap" style="padding-top: 56px; padding-bottom: 32px">
+  <div class="article">
+    <h2>Three questions, three answers</h2>
+    <ol class="qa">
+      <li>
+        <p class="eyebrow">Q1 · Do AI-exposed jobs sit next to each other?</p>
+        <p><strong>Yes.</strong> In 1,000 random shuffles of the exposure scores, none came close to the real clustering (z = 60.6 for capability, 51.0 for usage). Shuffling only within the same job family still falls well short (z = 15.8 and 12.6). The result holds with 5, 10 or 20 neighbours per job.</p>
+      </li>
+      <li>
+        <p class="eyebrow">Q2 · Does the measure matter?</p>
+        <p><strong>Yes.</strong> Usage clusters less than capability: the difference is 0.12, with a 95% bootstrap range of 0.111 to 0.135. The two measures broadly agree on <em>where</em> AI matters (rank correlation 0.70), but not job by job.</p>
+      </li>
+      <li>
+        <p class="eyebrow">Q3 · Do exposed workers still have somewhere to go?</p>
+        <p><strong>Often not directly.</strong> Under capability, only 48% of exposed jobs have a low-exposure job one step away; 49% need two steps. Under usage, 72% have a one-step route.</p>
+      </li>
+    </ol>
+    <div class="callout">
+      <p class="eyebrow">Example · Customer service representatives</p>
+      <p>Under capability, none of its skill neighbours has low exposure: the nearest is mental health counsellors, two steps away. Under usage, telephone operators are a direct route. Yet telephone operators are the <em>most</em> capability-exposed job in the data. A job that looks safe under one measure can be the most exposed under the other.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FIGURES -->
+<section class="wrap" style="padding-top: 56px; padding-bottom: 32px">
+  <div class="section-head">
+    <h2>Figures</h2>
+  </div>
+  <figure class="fig fig-wide">
+    <img src="img/network-capability-usage.png" width="1008" height="543" loading="lazy" alt="Two copies of the same skill network of 720 occupations. Physical jobs at the top are blue (low exposure); cognitive jobs at the bottom are red (high exposure) under both capability and usage.">
+    <figcaption><strong>Figure 1.</strong> The same skill network, coloured by capability (a) and usage (b). Exposure concentrates at one pole of the network, matching the split between social-cognitive and physical jobs found by Alabdulkareem et al. (2018).</figcaption>
+  </figure>
+  <div class="row figs">
+    <figure class="fig">
+      <img src="img/capability-vs-usage.png" width="790" height="690" loading="lazy" alt="Scatter plot of capability rank against usage rank for each occupation, coloured by network community. Most points follow the diagonal, with a flat band of jobs that have no recorded usage.">
+      <figcaption><strong>Figure 2.</strong> Capability and usage agree on where AI matters, not on every job. The flat band at the bottom is the 175 jobs with no recorded usage.</figcaption>
+    </figure>
+    <figure class="fig">
+      <img src="img/steps-to-safety.png" width="690" height="440" loading="lazy" alt="Bar chart of steps to the nearest low-exposure occupation. Capability: 48% one step, 49% two steps, 3% three. Usage: 72% one step, 28% two steps.">
+      <figcaption><strong>Figure 3.</strong> Steps from each exposed job to its nearest low-exposure job. Under capability, safety is further away.</figcaption>
+    </figure>
+  </div>
+  <figure class="fig fig-narrow">
+    <img src="img/trapped-by-group.png" width="790" height="545" loading="lazy" alt="Horizontal bar chart of the share of exposed occupations that are trapped, by occupation group, under capability and usage.">
+    <figcaption><strong>Figure 4.</strong> Who has no direct escape route? Share of exposed jobs that are trapped, by occupation group (groups with at least 5 exposed jobs under both measures).</figcaption>
+  </figure>
+</section>
+
+<!-- METHOD -->
+<section class="wrap" style="padding-top: 56px">
+  <div class="article">
+    <h2>Data and method</h2>
+    <p><strong>720 US occupations</strong> with all three kinds of data. Skills come from O*NET 29.0: the importance of 120 abilities, knowledge areas and skills for each job. Task data were left out on purpose, so the network is not built from the same information as the exposure scores.</p>
+    <ol class="steps-list">
+      <li><strong>Key skills.</strong> A skill is key for a job when it is more important there than across jobs in general (revealed comparative advantage above 1).</li>
+      <li><strong>Link jobs.</strong> Two jobs are linked by the share of key skills they have in common; each job keeps its 10 closest neighbours, giving 5,772 links.</li>
+      <li><strong>Test clustering.</strong> Compare the real network with 1,000 shuffles of the exposure scores, across all jobs and within job families.</li>
+      <li><strong>Escape routes.</strong> For each job: the closest job with low exposure, and how many steps away it is. Exposed = top quarter of a measure; low exposure = below the median.</li>
+    </ol>
+    <p>Both exposure scores are turned into percentile ranks, so they are on the same 0–1 scale. In the lookup above, "key skills most linked to exposure" are the job's key skills whose importance goes most strongly with AI exposure across all 720 jobs (a correlation, r).</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top: 56px">
+  <div class="row">
+    <div class="article-card">
+      <h2>Who can use this</h2>
+      <ul>
+        <li><strong>Training providers</strong> and employment services: retrain people into jobs that are less exposed, not into exposed neighbours.</li>
+        <li><strong>Companies:</strong> see which roles have realistic internal moves, and which teams have nowhere close to go.</li>
+        <li><strong>Policy makers:</strong> target support where routes are few, and don't rely on a single exposure score.</li>
+        <li><strong>Individuals:</strong> check your own job, and check a new job under more than one measure before moving.</li>
+      </ul>
+    </div>
+    <div class="article-card">
+      <h2>What these results don't show</h2>
+      <ul>
+        <li><strong>Skills are not moves.</strong> The network shows possible moves, not real ones.</li>
+        <li><strong>Usage counts tasks, not workers.</strong> It covers one AI product at one point in time; 24% of jobs have no recorded usage.</li>
+        <li><strong>Exposure is not job loss.</strong> AI doing a task and AI helping with it are not yet separated.</li>
+        <li><strong>Language models only.</strong> Robots and physical automation are not measured, so physical jobs are not "safe" by default.</li>
+        <li><strong>US data;</strong> 720 of 879 occupations could be matched.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRESS -->
+<section class="wrap" style="padding-top: 72px">
+  <div class="section-head">
+    <h2>Progress</h2>
+  </div>
+  <ol class="timeline">
+    <li class="done">
+      <p class="eyebrow">November 2026 · Done</p>
+      <h3>Research proposal</h3>
+      <p>Question, hypotheses and the three measures: capability, usage and money.</p>
+    </li>
+    <li class="done">
+      <p class="eyebrow">December 2026 · Done</p>
+      <h3>Part 1: capability vs usage</h3>
+      <p>Research report for the Economic Complexity course: the network, the clustering tests and escape routes for 720 jobs. The results on this page.</p>
+    </li>
+    <li>
+      <p class="eyebrow">Next · Thesis</p>
+      <h3>Money, and real moves</h3>
+      <p>Add startup investment as the third measure; split usage into AI doing a task versus helping with it; check routes against real job moves; add robotics exposure; look at who is affected and where.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- CITE + DOWNLOADS -->
+<section id="cite" class="wrap" style="padding-top: 72px; padding-bottom: 88px">
+  <div class="cite-box">
+    <div style="flex: 1 1 560px; min-width: 0">
+      <p class="eyebrow">Cite this work</p>
+      <p class="citation" id="citation-text">Jaber, S. (2026). Capability or Usage? Does AI exposure cluster in the occupational skill network? Research report, Economic Complexity, Corvinus University of Budapest. https://seifjaber.com/research/ai-exposure/</p>
+    </div>
+    <div class="cite-actions">
+      <button type="button" id="copy-citation">Copy citation</button>
+      <a href="network.json" download>Download the data (JSON)</a>
+    </div>
+  </div>
+  <details class="refs">
+    <summary>Main sources</summary>
+    <ul>
+      <li>Eloundou, T., Manning, S., Mishkin, P. &amp; Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. <em>Science</em>.</li>
+      <li>Handa, K. et al. (2025). Which economic tasks are performed with AI? Evidence from millions of Claude conversations. Anthropic Economic Index.</li>
+      <li>Hidalgo, C. A., Klinger, B., Barabási, A.-L. &amp; Hausmann, R. (2007). The product space conditions the development of nations. <em>Science</em>.</li>
+      <li>Alabdulkareem, A. et al. (2018). Unpacking the polarization of workplace skills. <em>Science Advances</em>.</li>
+      <li>Neffke, F., Otto, A. &amp; Weyh, A. (2017). Inter-industry labor flows. <em>Journal of Economic Behavior &amp; Organization</em>.</li>
+      <li>O*NET 29.0 Database, U.S. Department of Labor.</li>
+    </ul>
+  </details>
 </section>
 
 </main>
