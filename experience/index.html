@@ -3,13 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Experience · Seif Jaber · SEO Manager at EF</title>
-  <meta name="description" content="Seif Jaber's career: SEO Manager at EF, Senior SEO Strategist at Publicis Groupe Hungary, Senior SEO Analyst at Coalition Technologies, and an MSc in Social Data Science at Corvinus University of Budapest." />
+  <title>Seif Jaber · SEO Strategy Lead for 250+ Websites · Experience</title>
+  <meta name="description" content="Seif Jaber builds SEO strategies for single markets and globally: SEO for 250+ websites at EF, +44% organic growth in Thailand for a global skincare brand, $300K+/month in new business from sales audits. Download the CV." />
   <link rel="canonical" href="https://seifjaber.com/experience/" />
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Experience · Seif Jaber" />
-  <meta property="og:description" content="7+ years in SEO, from agency analyst to SEO Manager at EF." />
+  <meta property="og:title" content="Seif Jaber · SEO strategy for one market, and for 250+ websites" />
+  <meta property="og:description" content="Market and global SEO strategy, the results it delivered, and AURA, the AI platform I built to run it." />
   <meta property="og:url" content="https://seifjaber.com/experience/" />
+  <meta property="og:image" content="https://seifjaber.com/assets/aura/all-markets.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://seifjaber.com/experience/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Seif Jaber",
+    "url": "https://seifjaber.com/",
+    "jobTitle": "SEO Manager",
+    "worksFor": {"@type": "Organization", "name": "EF Education First"},
+    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Applied Science Private University"}],
+    "knowsLanguage": ["ar", "en"],
+    "knowsAbout": ["SEO strategy", "International SEO", "Technical SEO", "Generative engine optimization", "AI automation", "Data science"],
+    "sameAs": ["https://www.linkedin.com/in/seif-jaber/", "https://github.com/seifjaber97"]
+  }
+}
+</script>
   <meta name="theme-color" content="#0B0D10" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -257,6 +276,29 @@
         left: -1.9375rem;
       }
     }
+    /* Experience page: results, tools, gallery */
+    .result-card{border:1px solid #222834;background:#13171F;border-radius:.75rem;padding:1.25rem 1.25rem 1.1rem;display:flex;flex-direction:column}
+    .result-num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:2.25rem;line-height:1.05;color:#38BDF8;letter-spacing:-.02em}
+    .result-what{margin-top:.45rem;font-size:.875rem;line-height:1.45;color:#F1F5F9;flex:1}
+    .result-src{margin-top:.9rem;font-family:"JetBrains Mono",monospace;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#10B981}
+    .tool-card{border:1px solid #222834;background:#13171F;border-radius:.75rem;padding:1.25rem}
+    .tool-when{font-family:"JetBrains Mono",monospace;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#94A3B8}
+    .tool-name{margin-top:.3rem;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.05rem;color:#F1F5F9}
+    .tool-text{margin-top:.35rem;font-size:.8125rem;line-height:1.55;color:#94A3B8}
+    .skill-tag{border:1px solid rgba(34,40,52,.9);background:#0B0D10;border-radius:.3rem;padding:.2rem .55rem;font-family:"JetBrains Mono",monospace;font-size:11px;color:#94A3B8}
+    .aura-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+    .aura-gallery figure:first-child{grid-column:1 / -1}
+    .aura-shot{display:block;width:100%;border:1px solid #222834;background:#13171F;border-radius:.75rem;overflow:hidden;text-align:left;transition:border-color .2s}
+    .aura-shot:hover{border-color:rgba(56,189,248,.5)}
+    .aura-shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left;background:#F4F4F0}
+    .aura-shot figcaption{padding:.6rem .8rem .7rem;font-size:.75rem;line-height:1.45;color:#94A3B8}
+    .aura-shot figcaption b{color:#F1F5F9;font-weight:600}
+    @media (max-width:640px){
+      .aura-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.75rem;margin:0 -1rem;padding:0 1rem .5rem}
+      .aura-gallery figure{flex:0 0 86%;scroll-snap-align:start}
+    }
+    @media (min-width:1280px){.aura-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    #lightbox img{max-height:calc(100vh - 9rem);width:auto;max-width:100%}
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-cyanNode/20 selection:text-cyanNode relative overflow-x-hidden">
@@ -294,12 +336,10 @@
 
       <!-- Actions: Command Palette & Mobile Menu -->
       <div class="flex items-center gap-2.5">
-        <a href="../research/ai-exposure/#explore" class="flex items-center gap-2.5 rounded-lg border border-hairline bg-slateCard px-3 py-1.5 text-xs text-mutedGray transition-all hover:border-cyanNode/50 hover:text-offWhite">
-          <svg class="h-3.5 w-3.5 text-cyanNode" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
-          </svg>
-          <span class="hidden sm:inline">Look up your job</span>
-          <span class="sm:hidden">Job lookup</span>
+        <a href="../assets/Seif_Jaber-CV.pdf" download="Seif_Jaber-CV.pdf" class="flex items-center gap-2 rounded-lg border border-cyanNode/50 bg-cyanNode/10 px-3 py-1.5 text-xs font-medium text-cyanNode transition-all hover:bg-cyanNode hover:text-obsidian">
+          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+          <span class="hidden sm:inline">Download CV</span>
+          <span class="sm:hidden">CV</span>
         </a>
 
         <!-- Mobile Menu Toggle -->
@@ -329,54 +369,308 @@
 
 
   <main class="relative z-10 w-full px-4 sm:px-6 lg:px-10 2xl:px-16">
+
+    <!-- HERO -->
     <section class="py-12 sm:py-16">
       <p class="font-mono text-xs text-mutedGray"><a href="../" class="hover:text-offWhite">Home</a> / Experience</p>
-      <div class="mt-5 grid grid-cols-1 items-end gap-8 lg:grid-cols-12">
-        <div class="lg:col-span-7">
-          <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">Experience</span>
-          <h1 class="mt-2 font-display text-4xl font-bold leading-tight tracking-tight text-offWhite sm:text-5xl sm:leading-[1.08]">
-            Career Spine <span class="text-cyanNode">&amp; key milestones.</span>
-          </h1>
-          <p class="mt-4 max-w-2xl text-base leading-relaxed text-mutedGray sm:text-lg">
-            From software engineering to agency SEO to leading SEO at EF, alongside an MSc in Social Data Science. Large nodes are roles and studies; diamond milestones are results and outputs. Click a milestone for the details.
-          </p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <span class="inline-flex items-center gap-2 rounded-md border border-emeraldMetric/30 bg-emeraldMetric/10 px-2.5 py-0.5 font-mono text-[11px] text-emeraldMetric"><span class="status-pulse relative h-1.5 w-1.5 rounded-full bg-emeraldMetric"></span>Open to Head of SEO and AI-in-search roles</span>
+        <span class="rounded-md border border-hairline bg-slateCard px-2.5 py-0.5 font-mono text-[11px] text-mutedGray">Budapest · Arabic &amp; English</span>
+      </div>
+      <h1 class="mt-5 max-w-5xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-offWhite sm:text-6xl">
+        I build SEO strategies that win in one market, <span class="text-cyanNode">and across 250+ websites.</span>
+      </h1>
+      <p class="mt-5 max-w-3xl text-base leading-relaxed text-mutedGray sm:text-lg">
+        Seven years of turning search data into strategy: market by market for global brands at agencies, and globally at EF, where I lead SEO for over 250 websites and built the AI platform that runs that strategy. <strong class="font-semibold text-offWhite">Every result on this page comes from an SEO strategy I designed and led.</strong>
+      </p>
+      <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <a href="../assets/Seif_Jaber-CV.pdf" download="Seif_Jaber-CV.pdf" class="inline-flex items-center justify-center gap-2 rounded-lg bg-cyanNode px-5 py-3 font-mono text-xs font-semibold text-obsidian transition-colors hover:bg-offWhite">
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+          Download CV (PDF)
+        </a>
+        <a href="#contact" class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard px-5 py-3 font-mono text-xs font-medium text-offWhite transition-colors hover:border-cyanNode/50">Get in touch</a>
+        <a href="https://www.linkedin.com/in/seif-jaber/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard px-5 py-3 font-mono text-xs font-medium text-offWhite transition-colors hover:border-cyanNode/50">LinkedIn ↗</a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <div class="rounded-xl border border-hairline bg-slateCard p-4 sm:p-5">
+          <p class="font-display text-3xl font-bold text-offWhite sm:text-4xl">250+</p>
+          <p class="mt-1 text-xs leading-snug text-mutedGray sm:text-sm">websites I lead SEO for at EF</p>
         </div>
-        <div class="grid grid-cols-3 gap-3 lg:col-span-5">
-          <div class="rounded-xl border border-hairline bg-slateCard p-4">
-            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">7+</p>
-            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Years in SEO</p>
-          </div>
-          <div class="rounded-xl border border-hairline bg-slateCard p-4">
-            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">50+</p>
-            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Market sites at EF</p>
-          </div>
-          <div class="rounded-xl border border-hairline bg-slateCard p-4">
-            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">95%+</p>
-            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Client retention</p>
-          </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-4 sm:p-5">
+          <p class="font-display text-3xl font-bold text-offWhite sm:text-4xl">$300K+</p>
+          <p class="mt-1 text-xs leading-snug text-mutedGray sm:text-sm">a month in new business won by my sales audits</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-4 sm:p-5">
+          <p class="font-display text-3xl font-bold text-offWhite sm:text-4xl">95%</p>
+          <p class="mt-1 text-xs leading-snug text-mutedGray sm:text-sm">client retention across 170 clients</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-4 sm:p-5">
+          <p class="font-display text-3xl font-bold text-offWhite sm:text-4xl">7+</p>
+          <p class="mt-1 text-xs leading-snug text-mutedGray sm:text-sm">years in SEO, after a degree in computer science</p>
         </div>
       </div>
     </section>
 
-    <section class="border-t border-hairline py-12 sm:py-16">
-      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-        <h2 class="font-display text-xl font-bold tracking-tight text-offWhite sm:text-2xl">Roles, studies &amp; milestones</h2>
+    <!-- 01 STRATEGY -->
+    <section id="strategy" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">01 // SEO strategy</span>
+      <h2 class="mt-2 max-w-3xl font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">Strategy for one market. Strategy for all of them.</h2>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-mutedGray sm:text-base">Most SEO work stops at audits and keyword lists. What I build is the plan that decides what each market does next, and why, then the measurement that proves it worked.</p>
+
+      <div class="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <article class="rounded-2xl border border-hairline bg-slateCard p-6 sm:p-8">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-emeraldMetric">Market strategy</span>
+          <h3 class="mt-1.5 font-display text-xl font-bold text-offWhite sm:text-2xl">Built around one market's own search</h3>
+          <p class="mt-2 text-sm leading-relaxed text-mutedGray">Each market gets its own plan, built from its search demand, competitors, language and site health: what to fix first, which content to create for that market's keywords, and a forecast to measure against.</p>
+          <div class="mt-6">
+            <p class="font-mono text-[10px] uppercase tracking-wider text-mutedGray">One skincare brand, four market strategies · organic growth</p>
+            <div class="mt-3 space-y-2.5">
+              <div class="flex items-center gap-3 font-mono text-xs"><span class="w-24 shrink-0 text-offWhite">Thailand</span><div class="h-2.5 flex-1 rounded-full bg-obsidian"><div class="h-full rounded-full bg-emeraldMetric" style="width:100%"></div></div><span class="w-12 shrink-0 text-right text-emeraldMetric">+44%</span></div>
+              <div class="flex items-center gap-3 font-mono text-xs"><span class="w-24 shrink-0 text-offWhite">MENA</span><div class="h-2.5 flex-1 rounded-full bg-obsidian"><div class="h-full rounded-full bg-emeraldMetric" style="width:79.5%"></div></div><span class="w-12 shrink-0 text-right text-emeraldMetric">+35%</span></div>
+              <div class="flex items-center gap-3 font-mono text-xs"><span class="w-24 shrink-0 text-offWhite">South Africa</span><div class="h-2.5 flex-1 rounded-full bg-obsidian"><div class="h-full rounded-full bg-emeraldMetric" style="width:34.1%"></div></div><span class="w-12 shrink-0 text-right text-emeraldMetric">+15%</span></div>
+              <div class="flex items-center gap-3 font-mono text-xs"><span class="w-24 shrink-0 text-offWhite">India</span><div class="h-2.5 flex-1 rounded-full bg-obsidian"><div class="h-full rounded-full bg-emeraldMetric" style="width:13.6%"></div></div><span class="w-12 shrink-0 text-right text-emeraldMetric">+6%</span></div>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-mutedGray">A leading Beiersdorf skincare brand, at Publicis Groupe. The results won the agency <strong class="text-offWhite">4 more of the brand's markets</strong>.</p>
+          </div>
+          <div class="mt-5 rounded-lg border border-hairline bg-obsidian p-4">
+            <p class="text-sm leading-relaxed text-mutedGray"><strong class="text-offWhite">Altibbi, 1.2M+ pages:</strong> a strategy built on internal linking raised indexation of the most important pages by up to 12%.</p>
+          </div>
+        </article>
+
+        <article class="rounded-2xl border border-cyanNode/30 bg-slateCard p-6 sm:p-8">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-cyanNode">Global strategy</span>
+          <h3 class="mt-1.5 font-display text-xl font-bold text-offWhite sm:text-2xl">One framework, run in every market</h3>
+          <p class="mt-2 text-sm leading-relaxed text-mutedGray">Across markets I set the shared standards, priorities and measurement, then let each market adapt them to its language and demand, so a win in one market can be rolled out to the rest.</p>
+          <div class="mt-6 grid grid-cols-2 gap-3">
+            <div class="rounded-lg border border-hairline bg-obsidian p-4">
+              <p class="font-display text-3xl font-bold text-offWhite">40 <span class="text-mutedGray">→</span> <span class="text-cyanNode">60</span></p>
+              <p class="mt-1 text-xs leading-snug text-mutedGray">average technical SEO health across EF markets</p>
+            </div>
+            <div class="rounded-lg border border-hairline bg-obsidian p-4">
+              <p class="font-display text-3xl font-bold text-offWhite">55</p>
+              <p class="mt-1 text-xs leading-snug text-mutedGray">markets in my division, plus requests from EF's other divisions</p>
+            </div>
+            <div class="rounded-lg border border-hairline bg-obsidian p-4">
+              <p class="font-display text-3xl font-bold text-offWhite">1 click</p>
+              <p class="mt-1 text-xs leading-snug text-mutedGray">for a market audit that used to take a week</p>
+            </div>
+            <div class="rounded-lg border border-hairline bg-obsidian p-4">
+              <p class="font-display text-3xl font-bold text-offWhite">3</p>
+              <p class="mt-1 text-xs leading-snug text-mutedGray">regions led at Publicis: MENA, Asia and Europe</p>
+            </div>
+          </div>
+          <p class="mt-5 text-sm leading-relaxed text-mutedGray">At EF there was no budget for more people, so I made the strategy run itself: <a href="#aura" class="font-medium text-cyanNode hover:underline">AURA</a> applies it to every market at once.</p>
+        </article>
+      </div>
+
+      <h3 class="mt-12 font-display text-lg font-bold text-offWhite sm:text-xl">How I build a strategy</h3>
+      <ol class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <li class="rounded-xl border border-hairline bg-slateCard p-5"><span class="font-mono text-[10px] text-cyanNode">STEP 01</span><h4 class="mt-1 font-display text-sm font-bold text-offWhite">Diagnose</h4><p class="mt-1 text-xs leading-relaxed text-mutedGray">Sitewide technical audit and performance data from Search Console and GA4, market by market.</p></li>
+        <li class="rounded-xl border border-hairline bg-slateCard p-5"><span class="font-mono text-[10px] text-cyanNode">STEP 02</span><h4 class="mt-1 font-display text-sm font-bold text-offWhite">Find the demand</h4><p class="mt-1 text-xs leading-relaxed text-mutedGray">Keyword and intent research in each market's language, including the questions people now ask AI.</p></li>
+        <li class="rounded-xl border border-hairline bg-slateCard p-5"><span class="font-mono text-[10px] text-cyanNode">STEP 03</span><h4 class="mt-1 font-display text-sm font-bold text-offWhite">Prioritise &amp; forecast</h4><p class="mt-1 text-xs leading-relaxed text-mutedGray">Rank the work by clicks at risk and market potential; forecast the outcome with time-series models.</p></li>
+        <li class="rounded-xl border border-hairline bg-slateCard p-5"><span class="font-mono text-[10px] text-cyanNode">STEP 04</span><h4 class="mt-1 font-display text-sm font-bold text-offWhite">Ship with the teams</h4><p class="mt-1 text-xs leading-relaxed text-mutedGray">Developers, content, product and local markets, with clear tickets and weekly check-ins.</p></li>
+        <li class="rounded-xl border border-hairline bg-slateCard p-5"><span class="font-mono text-[10px] text-cyanNode">STEP 05</span><h4 class="mt-1 font-display text-sm font-bold text-offWhite">Measure &amp; scale</h4><p class="mt-1 text-xs leading-relaxed text-mutedGray">Report against the forecast, keep what works and roll it out to the other markets.</p></li>
+      </ol>
+    </section>
+
+    <!-- 02 RESULTS -->
+    <section id="results" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">02 // Results</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">What my strategies delivered</h2>
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div class="result-card"><p class="result-num">+44%</p><p class="result-what">organic growth in Thailand</p><p class="result-src">Market strategy · skincare brand · Publicis</p></div>
+        <div class="result-card"><p class="result-num">2×</p><p class="result-what">buy-now clicks for the same brand, with 55% fewer site errors</p><p class="result-src">Market strategy · Publicis</p></div>
+        <div class="result-card"><p class="result-num">+4</p><p class="result-what">markets the brand gave the agency because of the results</p><p class="result-src">New business · Publicis</p></div>
+        <div class="result-card"><p class="result-num">40 → 60</p><p class="result-what">average technical SEO health across markets</p><p class="result-src">Global strategy · EF</p></div>
+        <div class="result-card"><p class="result-num">$300K+</p><p class="result-what">a month in new business, from the sales audits I led</p><p class="result-src">Sales strategy · Coalition Technologies</p></div>
+        <div class="result-card"><p class="result-num">95%</p><p class="result-what">client retention across 170 clients, including Roku, Paul Mitchell, Rocketbook and Blendjet</p><p class="result-src">Client strategy · Coalition Technologies</p></div>
+        <div class="result-card"><p class="result-num">+12%</p><p class="result-what">indexation of important pages on a 1.2M-page site</p><p class="result-src">Technical strategy · Altibbi</p></div>
+        <div class="result-card"><p class="result-num">1 click</p><p class="result-what">for a market audit that took a week, across 250+ websites</p><p class="result-src">Automation · EF</p></div>
+      </div>
+    </section>
+
+    <!-- 03 AURA -->
+    <section id="aura" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">03 // Built by me</span>
+      <div class="mt-2 grid grid-cols-1 gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <h2 class="font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">AURA: a global SEO strategy that runs itself</h2>
+          <p class="mt-3 text-sm leading-relaxed text-mutedGray sm:text-base">Leading SEO for 250+ websites with no extra headcount meant one choice: automate. AURA is the platform I designed and built at EF to apply the same strategy to every market, every day.</p>
+          <ul class="mt-5 space-y-2.5 text-sm leading-relaxed text-mutedGray">
+            <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyanNode"></span><span><strong class="text-offWhite">Technical SEO on autopilot:</strong> finds issues, suggests the fix with AI and connects to the CMS to resolve it.</span></li>
+            <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyanNode"></span><span><strong class="text-offWhite">Content &amp; localisation:</strong> writes one master piece and localises it around each market's own keywords.</span></li>
+            <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyanNode"></span><span><strong class="text-offWhite">AI search (GEO):</strong> tracks AI Overviews, AI Mode and brand mentions in LLMs, by search intent.</span></li>
+            <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyanNode"></span><span><strong class="text-offWhite">Performance analysis:</strong> Search Console and GA4 for every market, with AI-written summaries and next steps.</span></li>
+            <li class="flex gap-2.5"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyanNode"></span><span><strong class="text-offWhite">Content gaps &amp; migrations:</strong> finds gaps, opportunities and duplicates across markets, and automates website migrations.</span></li>
+          </ul>
+          <div class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
+            <div class="rounded-lg border border-hairline bg-slateCard p-3.5"><p class="font-display text-lg font-bold text-cyanNode">Week → 1 click</p><p class="mt-0.5 text-xs text-mutedGray">per market audit</p></div>
+            <div class="rounded-lg border border-hairline bg-slateCard p-3.5"><p class="font-display text-lg font-bold text-cyanNode">One hire saved</p><p class="mt-0.5 text-xs text-mutedGray">work it now covers</p></div>
+            <div class="rounded-lg border border-hairline bg-slateCard p-3.5"><p class="font-display text-lg font-bold text-cyanNode">Beyond SEO</p><p class="mt-0.5 text-xs text-mutedGray">other teams asked to use it</p></div>
+          </div>
+          <p class="mt-5 text-sm leading-relaxed text-mutedGray">It is also changing how EF works: SEO knowledge no longer sits only with the SEO team, because stakeholders across teams can use AURA themselves.</p>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div id="auraGallery" class="aura-gallery" aria-label="AURA screenshots">
+            <!-- filled by script below -->
+          </div>
+          <p class="mt-3 font-mono text-[11px] text-mutedGray">Screenshots use demo data (“Acme”). Tap an image to enlarge.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 TOOLS -->
+    <section id="tools" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">04 // Tools</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">At every SEO job, I automated the busywork</h2>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-mutedGray sm:text-base">AURA didn't come from nowhere. Each tool was built to free time for strategy, and each one grew from the last.</p>
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-5">
+        <div class="tool-card"><span class="tool-when">Coalition</span><h3 class="tool-name">Prophet forecasts</h3><p class="tool-text">Replaced the old sales-audit forecast (search volume × ranking position) with time-series forecasting in Prophet.</p></div>
+        <div class="tool-card"><span class="tool-when">Publicis</span><h3 class="tool-name">Screaming Cat</h3><p class="tool-text">My first technical-audit automation: diagnostics, 404 redirect handling and internal link equity, straight from crawl exports.</p></div>
+        <div class="tool-card"><span class="tool-when">Publicis</span><h3 class="tool-name">GA3 data archive</h3><p class="tool-text">Saved every client's GA3 data in a database before Google shut it down, so the team could query history instead of digging through Excel files.</p></div>
+        <div class="tool-card"><span class="tool-when">Publicis</span><h3 class="tool-name">NeuraSJ</h3><p class="tool-text">Over 20 AI agents for keyword research, content strategy briefs and presentation story flow. The team took on more projects with the same people.</p></div>
+        <div class="tool-card border-cyanNode/40"><span class="tool-when text-cyanNode">EF · now</span><h3 class="tool-name">AURA</h3><p class="tool-text">The global platform above: audits, fixes, content, GEO and reporting for 250+ websites.</p></div>
+      </div>
+    </section>
+
+    <!-- 05 LEADERSHIP -->
+    <section id="leadership" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">05 // Leadership</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">Teams, clients and change</h2>
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <p class="font-display text-3xl font-bold text-offWhite">4</p>
+          <h3 class="mt-2 font-display text-base font-bold text-offWhite">Junior analysts led</h3>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">At Coalition, after being promoted from junior to senior within four months. My Coalition results were built with this team.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <p class="font-display text-3xl font-bold text-offWhite">4.6</p>
+          <h3 class="mt-2 font-display text-base font-bold text-offWhite">Highest team review rating</h3>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">At Publicis, from sharing tips and training with the team in every weekly meeting.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <p class="font-display text-3xl font-bold text-offWhite">AI shift</p>
+          <h3 class="mt-2 font-display text-base font-bold text-offWhite">Led a client through it</h3>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">When LLMs disrupted search, I used ITIL change management to guide my client through it, and helped them win against competitors appearing in AI answers.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <p class="font-display text-3xl font-bold text-offWhite">Global</p>
+          <h3 class="mt-2 font-display text-base font-bold text-offWhite">Across regions and teams</h3>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">Clients across MENA, Asia and Europe at Publicis; global scope at EF, working with content, product, analytics, developers and local markets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 RECOMMENDATIONS -->
+    <section id="recommendations" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">06 // Recommendations</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">What the people I worked with say</h2>
+
+      <figure class="mt-8 rounded-2xl border border-cyanNode/30 bg-slateCard p-6 sm:p-10">
+        <span class="font-mono text-[10px] uppercase tracking-wider text-cyanNode">Letter of recommendation · July 2025</span>
+        <blockquote class="mt-4 font-display text-2xl font-bold leading-snug text-offWhite sm:text-4xl">“Seif is, in short, a rare find.”</blockquote>
+        <div class="mt-5 grid grid-cols-1 gap-4 text-sm leading-relaxed text-mutedGray lg:grid-cols-3">
+          <p>“…playing a key role in developing tailored strategies to support innovative product initiatives for his focal client.”</p>
+          <p>“Few professionals that I’ve ever worked with showcase such a consistent and proactive approach.”</p>
+          <p>“Give him time to learn your business, and the results will speak for themselves.”</p>
+        </div>
+        <figcaption class="mt-6 flex items-center gap-3 border-t border-hairline pt-5">
+          <span class="flex h-10 w-10 items-center justify-center rounded-full bg-obsidian font-display text-sm font-bold text-cyanNode">CC</span>
+          <span><span class="block text-sm font-semibold text-offWhite">Christopher Cannoo</span><span class="block text-xs text-mutedGray">Former Search Director, Publicis Groupe Hungary · full letter on request</span></span>
+        </figcaption>
+      </figure>
+
+      <div class="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-3">
+        <figure class="rounded-xl border border-hairline bg-slateCard p-6">
+          <blockquote class="text-sm leading-relaxed text-mutedGray">“What I admire most about Seif is his constant drive to improve and increase productivity, especially through his impressive command of automation.”</blockquote>
+          <figcaption class="mt-4 text-xs"><span class="font-semibold text-offWhite">Pablo</span> <span class="text-mutedGray">· worked with Seif at Publicis · LinkedIn</span></figcaption>
+        </figure>
+        <figure class="rounded-xl border border-hairline bg-slateCard p-6">
+          <blockquote class="text-sm leading-relaxed text-mutedGray">“One of the best SEO analysts I’ve ever encountered… able to help generate savvy SEO campaigns for customers with the most challenging problems.”</blockquote>
+          <figcaption class="mt-4 text-xs"><span class="font-semibold text-offWhite">Daniel</span> <span class="text-mutedGray">· LinkedIn recommendation</span></figcaption>
+        </figure>
+        <figure class="rounded-xl border border-hairline bg-slateCard p-6">
+          <blockquote class="text-sm leading-relaxed text-mutedGray">“Dedicated, self-motivated, methodical, and very capable… He most definitely shines in a busy environment.”</blockquote>
+          <figcaption class="mt-4 text-xs"><span class="font-semibold text-offWhite">Mohyee</span> <span class="text-mutedGray">· LinkedIn recommendation</span></figcaption>
+        </figure>
+      </div>
+      <a href="https://www.linkedin.com/in/seif-jaber/details/recommendations/" target="_blank" rel="noopener noreferrer" class="mt-5 inline-block font-mono text-xs text-cyanNode hover:underline">Read all recommendations on LinkedIn ↗</a>
+    </section>
+
+    <!-- 07 CAREER SPINE -->
+    <section id="timeline" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">07 // Career</span>
+      <div class="mt-2 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <h2 class="font-display text-2xl font-bold tracking-tight text-offWhite sm:text-4xl">Roles, studies &amp; milestones</h2>
         <div class="flex flex-wrap gap-2" role="group" aria-label="Show">
           <button type="button" data-tl-filter="all" class="tl-filter-btn active rounded-lg border border-cyanNode/60 bg-cyanNode/15 px-3.5 py-2 font-mono text-xs font-medium text-cyanNode transition-all">Full Spine</button>
           <button type="button" data-tl-filter="role" class="tl-filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">Roles &amp; Education</button>
           <button type="button" data-tl-filter="achievement" class="tl-filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">Achievements Only</button>
         </div>
       </div>
-
+      <p class="mt-3 max-w-3xl text-sm text-mutedGray">Large nodes are roles and studies; the milestones between them are results. Click a milestone for the full story.</p>
       <div id="careerTimeline" class="career-spine mt-10 max-w-6xl space-y-5" aria-label="Career and academic timeline"></div>
     </section>
 
+    <!-- 08 EDUCATION -->
+    <section id="education" class="border-t border-hairline py-14 sm:py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">08 // Education &amp; skills</span>
+      <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <h3 class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Education</h3>
+          <p class="mt-2 font-display text-base font-bold text-offWhite">MSc Social Data Science</p>
+          <p class="text-sm text-mutedGray">Corvinus University of Budapest · in progress</p>
+          <p class="mt-3 font-display text-base font-bold text-offWhite">BSc Computer Science</p>
+          <p class="text-sm text-mutedGray">Applied Science Private University · top of my class</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <h3 class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Certifications</h3>
+          <ul class="mt-2 space-y-1.5 text-sm text-mutedGray">
+            <li><span class="text-offWhite">ITIL® Foundation</span>, IT Service Management</li>
+            <li><span class="text-offWhite">Google Analytics</span> &amp; Google Digital Marketing</li>
+            <li><span class="text-offWhite">SEMrush</span> Keyword Research &amp; Mobile SEO</li>
+            <li><span class="text-offWhite">SQL</span> for Data Science &amp; BI</li>
+          </ul>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <h3 class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Toolkit</h3>
+          <div class="mt-3 flex flex-wrap gap-1.5">
+            <span class="skill-tag">Search Console</span><span class="skill-tag">GA4</span><span class="skill-tag">GTM</span><span class="skill-tag">Looker Studio</span><span class="skill-tag">Screaming Frog</span><span class="skill-tag">Ahrefs</span><span class="skill-tag">SEMrush</span><span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span class="skill-tag">LLMs &amp; AI agents</span><span class="skill-tag">Machine learning</span><span class="skill-tag">Power BI</span>
+          </div>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <h3 class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Languages</h3>
+          <p class="mt-2 text-sm text-mutedGray"><span class="text-offWhite">Arabic</span> · native</p>
+          <p class="text-sm text-mutedGray"><span class="text-offWhite">English</span> · fluent</p>
+          <h3 class="mt-4 font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Markets</h3>
+          <p class="mt-2 text-sm text-mutedGray">Global at EF; MENA, Asia, Africa and Europe at Publicis; US clients at Coalition.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIRE CTA -->
+    <section class="border-t border-hairline py-14 sm:py-16">
+      <div class="rounded-2xl border border-cyanNode/30 bg-gradient-to-br from-cyanNode/10 via-slateCard to-slateCard p-6 sm:p-10">
+        <div class="grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <span class="font-mono text-xs uppercase tracking-widest text-emeraldMetric">Looking for a Head of SEO?</span>
+            <h2 class="mt-2 font-display text-2xl font-bold text-offWhite sm:text-3xl">Strategy that works in one market and scales to all of them, built by someone who also builds the AI to run it.</h2>
+          </div>
+          <div class="flex flex-col gap-3 lg:col-span-4 lg:items-end">
+            <a href="../assets/Seif_Jaber-CV.pdf" download="Seif_Jaber-CV.pdf" class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-cyanNode px-5 py-3 font-mono text-xs font-semibold text-obsidian transition-colors hover:bg-offWhite lg:w-auto">Download CV (PDF)</a>
+            <button type="button" onclick="copyEmail()" class="inline-flex w-full items-center justify-center rounded-lg border border-hairline bg-obsidian px-5 py-3 font-mono text-xs font-medium text-offWhite transition-colors hover:border-cyanNode/50 lg:w-auto">Copy email: seifjaber97@gmail.com</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <footer id="contact" class="border-t border-hairline py-14">
       <div class="rounded-2xl border border-hairline bg-slateCard p-6 sm:p-10">
         <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
           <div class="md:col-span-7">
-            <span class="font-mono text-xs uppercase tracking-widest text-emeraldMetric">03 // Connect</span>
+            <span class="font-mono text-xs uppercase tracking-widest text-emeraldMetric">Connect</span>
             <h2 class="mt-2 font-display text-2xl font-bold text-offWhite sm:text-3xl">
               Let’s talk search, data, or AI and work.
             </h2>
@@ -410,6 +704,7 @@
         </div>
       </div>
     </footer>
+
   </main>
 
   <div id="detailModal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -484,13 +779,24 @@
   </div>
 
 
+
+  <div id="lightbox" class="modal-backdrop fixed inset-0 z-[60] hidden flex-col items-center justify-center bg-obsidian/90 p-4" role="dialog" aria-modal="true" aria-label="AURA screenshot">
+    <button type="button" id="lbClose" class="absolute right-4 top-4 rounded-lg border border-hairline bg-slateCard px-3 py-2 font-mono text-xs text-offWhite" aria-label="Close">Close ✕</button>
+    <img id="lbImg" src="" alt="" class="rounded-lg border border-hairline" />
+    <p id="lbCap" class="mt-3 max-w-3xl text-center text-sm text-mutedGray"></p>
+    <div class="mt-3 flex gap-2">
+      <button type="button" id="lbPrev" class="rounded-lg border border-hairline bg-slateCard px-4 py-2 font-mono text-xs text-offWhite" aria-label="Previous">← Prev</button>
+      <button type="button" id="lbNext" class="rounded-lg border border-hairline bg-slateCard px-4 py-2 font-mono text-xs text-offWhite" aria-label="Next">Next →</button>
+    </div>
+  </div>
+
   <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 flex translate-y-4 items-center gap-2.5 rounded-lg border border-emeraldMetric/40 bg-slateCard px-4 py-2.5 font-mono text-xs text-offWhite opacity-0 shadow-xl transition-all duration-300">
     <span class="h-2 w-2 rounded-full bg-emeraldMetric"></span>
     <span id="toastMessage">Copied to clipboard</span>
   </div>
 
 
-  <script src="../assets/portfolio.js?v=6"></script>
+  <script src="../assets/portfolio.js?v=7"></script>
   <script>
     // Mobile menu
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -499,7 +805,59 @@
     document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileNav.classList.add('hidden')));
 
     // Close the pop-up with Escape
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDetailModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeDetailModal(); closeLightbox(); } });
+    // AURA gallery: edit this list to change the screenshots
+    const AURA_SHOTS = [
+      { file: 'all-markets', title: 'All markets at a glance', text: 'Technical health, issues and trends for every market: the global view I plan from.' },
+      { file: 'technical-audit', title: 'A market\'s technical audit', text: 'Prioritised by clicks at risk. This used to take a week per market.' },
+      { file: 'page-audit', title: 'Page audit with AI diagnosis', text: 'Pages across five markets, with a plain-language summary and next steps.' },
+      { file: 'ai-search', title: 'AI search (GEO)', text: 'AI Overviews and AI Mode visibility per market, by search intent.' },
+      { file: 'ai-audit-matrix', title: 'AI performance audit', text: 'The same findings compared market by market.' },
+      { file: 'prompt-searches', title: 'Prompt-like searches', text: 'The questions people ask that AI answers quote.' },
+      { file: 'content-studio', title: 'Content localisation', text: 'One master article, localised for 8 markets around each market\'s keyword.' },
+      { file: 'slug-audit', title: 'One page type, 10 markets', text: 'Translated URLs, errors, keywords and ideas side by side, for migrations and gaps.' },
+      { file: 'bulk-actions', title: 'Bulk actions', text: 'Run any report for every market at once.' },
+      { file: 'report', title: 'Executive report', text: 'An AI-written summary for all markets, ready as a PDF.' }
+    ];
+    const gal = document.getElementById('auraGallery');
+    gal.innerHTML = AURA_SHOTS.map((s, i) => `
+      <figure>
+        <button type="button" class="aura-shot" data-i="${i}" aria-label="Enlarge: ${s.title}">
+          <img src="../assets/aura/${s.file}.webp" width="1600" height="1000" loading="lazy" alt="AURA screenshot: ${s.title}. ${s.text}">
+          <figcaption><b>${s.title}.</b> ${s.text}</figcaption>
+        </button>
+      </figure>`).join('');
+    const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    let lbIndex = 0;
+    function showShot(i) {
+      lbIndex = (i + AURA_SHOTS.length) % AURA_SHOTS.length;
+      const s = AURA_SHOTS[lbIndex];
+      lbImg.src = '../assets/aura/' + s.file + '.webp';
+      lbImg.alt = 'AURA screenshot: ' + s.title;
+      lbCap.innerHTML = '<b class="text-offWhite">' + s.title + '.</b> ' + s.text + ' <span class="font-mono text-[11px]">(' + (lbIndex + 1) + ' / ' + AURA_SHOTS.length + ')</span>';
+    }
+    function closeLightbox() { lb.classList.add('hidden'); lb.classList.remove('flex'); document.body.style.overflow = ''; }
+    gal.querySelectorAll('.aura-shot').forEach(b => b.addEventListener('click', () => {
+      showShot(Number(b.dataset.i)); lb.classList.remove('hidden'); lb.classList.add('flex'); document.body.style.overflow = 'hidden';
+    }));
+    document.getElementById('lbClose').onclick = closeLightbox;
+    document.getElementById('lbPrev').onclick = () => showShot(lbIndex - 1);
+    document.getElementById('lbNext').onclick = () => showShot(lbIndex + 1);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'ArrowLeft') showShot(lbIndex - 1);
+      if (e.key === 'ArrowRight') showShot(lbIndex + 1);
+    });
+    let touchX = null;
+    lb.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 50) showShot(lbIndex + (dx < 0 ? 1 : -1));
+      touchX = null;
+    });
+
 
     renderCareerSpine('all');
   </script>
