@@ -6,8 +6,11 @@ My personal site: research, work and writing.
 
 - `index.html` – the homepage
 - `research/ai-exposure/index.html` – the thesis project page
-- `assets/style.css` – all colours, fonts and layout for every page
-- `assets/explorer.js` – makes the network explorer on the thesis page work
+- `assets/site.css` – the dark design: header, footer, homepage, cards, pop-ups
+- `assets/style.css` – extra styles for the research pages (job lookup, findings)
+- `assets/home.js` – homepage: the project list (edit `PROJECTS` at the top to add a card), the live network, search (Ctrl+K)
+- `assets/explorer.js` – the job lookup on the thesis page
+- `research/ai-exposure/network.json` – the network data, made by Step 24 of the notebook
 - `favicon.svg` – the little icon in the browser tab
 - `404.html` – the page people see if a link is broken
 - `CNAME` – tells GitHub Pages to use the domain seifjaber.com
@@ -17,5 +20,7 @@ My personal site: research, work and writing.
 
 1. Copy the folder `research/ai-exposure` and rename the copy, e.g. `research/my-new-question`.
 2. Change the text in the new `index.html`.
-3. Add a card for it in the Research section of the homepage `index.html`.
+3. Add it to the `PROJECTS` list at the top of `assets/home.js`.
 4. Add its address to `sitemap.xml`.
+
+After changing a .css or .js file, raise the `?v=` number where the pages load it (e.g. `?v=3` → `?v=4`) so visitors get the new version.

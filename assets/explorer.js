@@ -197,7 +197,7 @@
         c.setAttribute('r', k === i ? 16 : 10);
         c.setAttribute('class', 'net-node' + (k === i ? ' is-selected' : ' is-near'));
       } else {
-        c.setAttribute('fill', '#CDD1D8');
+        c.setAttribute('fill', '#2A3342');
         c.setAttribute('r', 5);
         c.setAttribute('class', 'net-node is-dim');
       }
