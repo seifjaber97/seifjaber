@@ -34,3 +34,10 @@ Until a file is there, the page shows the company's coloured initials instead.
 ## Jobs and projects
 
 Both live in `assets/portfolio.js`: `PORTFOLIO_ITEMS` (project cards) and `CAREER_SPINE` (roles and milestones).
+
+## research/italian-academics/
+Applied Network Science project: network position and h-index in Italian academia.
+- `index.html` — the page
+- `fields.js` — the field network explorer
+- `data/` — one small file per field (64 fields) plus `index.json`; made from Coauthorship_Network_AGG.graphml (no names or universities)
+- `img/` — figures from the report

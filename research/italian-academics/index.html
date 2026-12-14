@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Network position and scientific impact in Italian academia · Seif Jaber</title>
+<meta name="description" content="In the co-authorship network of 38,220 Italian academics, the h-index tracks how many people you write with and how tight the team is. Explore any field's network, colour it by h-index or co-authors.">
+<link rel="canonical" href="https://seifjaber.com/research/italian-academics/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Who you write with shapes your h-index: Italian academia as a network">
+<meta property="og:description" content="+124% h-index with more co-authors; tight teams beat bridges; the gender gap is a rank gap. 38,220 researchers, 64 explorable field networks.">
+<meta property="og:url" content="https://seifjaber.com/research/italian-academics/">
+<meta property="og:image" content="https://seifjaber.com/research/italian-academics/img/field-05I-network.png">
+<meta name="citation_title" content="Network position and scientific impact in Italian academia">
+<meta name="citation_author" content="Jaber, Seif">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_technical_report_institution" content="Corvinus University of Budapest">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0B0D10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Network position and scientific impact in Italian academia",
+  "author": {"@type": "Person", "name": "Seif Jaber", "url": "https://seifjaber.com/"},
+  "datePublished": "2026-12-06",
+  "publisher": {"@type": "Organization", "name": "Corvinus University of Budapest"},
+  "about": ["Co-authorship networks", "h-index", "Science of science", "Gender gap", "Network science"],
+  "isBasedOn": "https://doi.org/10.5061/dryad.wpzgmsbwj",
+  "url": "https://seifjaber.com/research/italian-academics/"
+}
+</script>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0D10',
+            slateCard: '#13171F',
+            slateHover: '#181E29',
+            hairline: '#222834',
+            offWhite: '#F1F5F9',
+            mutedGray: '#94A3B8',
+            cyanNode: '#38BDF8',
+            emeraldMetric: '#10B981',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            glowCyan: '0 0 24px -4px rgba(56, 189, 248, 0.25)',
+            glowEmerald: '0 0 24px -4px rgba(16, 185, 129, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle Technical Grid Texture */
+    body {
+      background-color: #0B0D10;
+      color: #F1F5F9;
+      background-image:
+        linear-gradient(to right, rgba(34, 40, 52, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 40, 52, 0.35) 1px, transparent 1px);
+      background-size: 48px 48px;
+      background-position: top center;
+    }
+
+    /* Radial subtle ambient lighting */
+    .ambient-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08) 0%, rgba(16, 185, 129, 0.03) 35%, transparent 70%);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0D10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #222834;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Card transitions */
+    .portfolio-card {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease, opacity 0.25s ease;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+      background-color: #161B25;
+    }
+
+    /* Pulse indicator */
+    @keyframes pulseRing {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      70% { transform: scale(2); opacity: 0; }
+      100% { transform: scale(2); opacity: 0; }
+    }
+    .status-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #10B981;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Modal fade */
+    .modal-backdrop {
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    /* =========================================================
+       CAREER SPINE TIMELINE (ROLES + INTERLEAVED ACHIEVEMENTS)
+    ========================================================== */
+    .career-spine {
+      position: relative;
+      padding-left: 2.75rem;
+    }
+
+    /* Continuous Vertical Gradient Rail */
+    .career-spine::before {
+      content: '';
+      position: absolute;
+      left: 0.9375rem;
+      top: 0.75rem;
+      bottom: 0.75rem;
+      width: 2px;
+      background: linear-gradient(
+        to bottom,
+        #38BDF8 0%,
+        #10B981 50%,
+        #A78BFA 100%
+      );
+      opacity: 0.6;
+    }
+
+    .spine-entry {
+      position: relative;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .spine-entry.hidden-node {
+      display: none;
+    }
+
+    /* Primary Role / Academic Node Marker */
+    .role-marker {
+      position: absolute;
+      left: -2.3125rem;
+      top: 1.5rem;
+      width: 1.125rem;
+      height: 1.125rem;
+      border-radius: 9999px;
+      background-color: #0B0D10;
+      border: 3px solid #38BDF8;
+      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.16);
+      z-index: 2;
+    }
+
+    .role-marker.domain-seo {
+      border-color: #10B981;
+      box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.16);
+    }
+
+    .role-marker.domain-research {
+      border-color: #A78BFA;
+      box-shadow: 0 0 0 5px rgba(167, 139, 250, 0.16);
+    }
+
+    /* Intermediate Achievement Node & Horizontal Dashed Branch */
+    .spine-achievement {
+      margin-left: 1.125rem;
+    }
+
+    .spine-achievement::before {
+      content: '';
+      position: absolute;
+      left: -2.875rem;
+      top: 50%;
+      width: 2.625rem;
+      height: 1px;
+      border-top: 1px dashed #334155;
+    }
+
+    .ach-marker {
+      position: absolute;
+      left: -3.1875rem;
+      top: 50%;
+      transform: translateY(-50%) rotate(45deg);
+      width: 0.625rem;
+      height: 0.625rem;
+      background-color: #10B981;
+      border: 2px solid #0B0D10;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.45);
+      z-index: 2;
+    }
+
+    .ach-card {
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .ach-card.clickable:hover {
+      transform: translateX(4px);
+      background-color: #181E29;
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    @media (max-width: 640px) {
+      .career-spine {
+        padding-left: 1.875rem;
+      }
+      .career-spine::before {
+        left: 0.5625rem;
+      }
+      .role-marker {
+        left: -1.8125rem;
+      }
+      .spine-achievement {
+        margin-left: 0.375rem;
+      }
+      .spine-achievement::before {
+        left: -1.625rem;
+        width: 1.5rem;
+      }
+      .ach-marker {
+        left: -1.9375rem;
+      }
+    }
+  </style>
+  <style>
+    .fx-seg{display:inline-flex;border:1px solid #222834;border-radius:.5rem;background:#13171F;padding:2px}
+    .fx-seg button{font-family:"JetBrains Mono",monospace;font-size:11px;color:#94A3B8;padding:.4rem .7rem;border-radius:.375rem;transition:all .15s}
+    .fx-seg button:hover{color:#F1F5F9}
+    .fx-seg button.is-on{background:rgba(56,189,248,.14);color:#38BDF8}
+    .fx-zoom{width:2rem;height:2rem;border:1px solid #222834;border-radius:.4rem;background:rgba(19,23,31,.92);color:#F1F5F9;font-family:"JetBrains Mono",monospace;font-size:15px;line-height:1}
+    .fx-zoom:hover{border-color:rgba(56,189,248,.6)}
+    .fx-gbar{position:relative;display:flex;flex-direction:column}
+    .fx-gpos{flex:1;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid rgba(148,163,184,.55)}
+    .fx-gneg{flex:1;display:flex;flex-direction:column;justify-content:flex-start}
+    .fx-gpos>div{border-radius:4px 4px 0 0}.fx-gneg>div{border-radius:0 0 4px 4px}
+    .fx-gval{position:absolute;left:0;right:0;top:0;text-align:center;font-family:"JetBrains Mono",monospace;font-size:11px;color:#F1F5F9}
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-cyanNode/20 selection:text-cyanNode relative overflow-x-hidden">
+  <div class="ambient-glow pointer-events-none fixed inset-0 z-0"></div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="sticky top-0 z-40 w-full border-b border-hairline bg-obsidian/80 backdrop-blur-md">
+    <div class="flex w-full items-center justify-between px-4 py-3.5 sm:px-6 lg:px-10 2xl:px-16">
+      <!-- Custom Geometric SJ Monogram + Domain -->
+      <a href="../../" class="group flex items-center gap-3 focus:outline-none">
+        <div class="relative flex h-9 w-9 items-center justify-center rounded-lg border border-hairline bg-slateCard transition-colors group-hover:border-cyanNode/60">
+          <!-- Custom Geometric SVG Monogram 'SJ' -->
+          <svg width="22" height="22" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- S geometric path -->
+            <path d="M12.5 6H6.5C5.67157 6 5 6.67157 5 7.5V12.5C5 13.3284 5.67157 14 6.5 14H11.5C12.3284 14 13 14.6716 13 15.5V20.5C13 21.3284 12.3284 22 11.5 22H5" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- J geometric path -->
+            <path d="M17.5 6H23V18.5C23 20.433 21.433 22 19.5 22C17.8 22 16.5 20.8 16.5 19.2" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Data node accent -->
+            <circle cx="23" cy="6" r="2" fill="#10B981"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-sm font-semibold tracking-tight text-offWhite sm:text-base">seifjaber.com</span>
+          <span class="font-mono text-[10px] uppercase tracking-wider text-mutedGray">SEO · AI · Data</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden items-center gap-7 md:flex">
+        <a href="../../#work-lab" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Work &amp; Lab</a>
+        <a href="../../#work-lab" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Research</a>
+        <a href="../../experience/" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Experience</a>
+        <a href="../../#contact" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Contact</a>
+      </nav>
+
+      <!-- Actions: Command Palette & Mobile Menu -->
+      <div class="flex items-center gap-2.5">
+        <a href="#explore" class="flex items-center gap-2.5 rounded-lg border border-hairline bg-slateCard px-3 py-1.5 text-xs text-mutedGray transition-all hover:border-cyanNode/50 hover:text-offWhite">
+          <svg class="h-3.5 w-3.5 text-cyanNode" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <span class="hidden sm:inline">Explore a field</span>
+          <span class="sm:hidden">Explore</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard p-2 text-mutedGray hover:text-offWhite md:hidden"
+          aria-label="Toggle Menu"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="hidden border-t border-hairline bg-obsidian/95 px-4 py-3 md:hidden">
+      <div class="flex flex-col space-y-2.5">
+        <a href="../../#work-lab" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Work &amp; Lab</a>
+        <a href="../../#work-lab" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Research</a>
+        <a href="../../experience/" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Experience</a>
+        <a href="../../#contact" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Contact</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="relative z-10 w-full px-4 sm:px-6 lg:px-10 2xl:px-16">
+
+    <!-- TITLE -->
+    <section class="py-12 sm:py-16">
+      <p class="font-mono text-xs text-mutedGray"><a href="../../#work-lab" class="hover:text-offWhite">Research</a> / Applied Network Science · project report</p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <span class="rounded-md border border-cyanNode/30 bg-cyanNode/10 px-2.5 py-0.5 font-mono text-[11px] text-cyanNode">Academic Research</span>
+        <span class="rounded-md border border-hairline bg-slateCard px-2.5 py-0.5 font-mono text-[11px] text-mutedGray">Network Science</span>
+        <span class="rounded-md border border-hairline bg-slateCard px-2.5 py-0.5 font-mono text-[11px] text-mutedGray">Science of Science</span>
+        <span class="rounded-md border border-hairline bg-slateCard px-2.5 py-0.5 font-mono text-[11px] text-mutedGray">Fixed-effects regression</span>
+        <span class="inline-flex items-center gap-2 rounded-md border border-emeraldMetric/30 bg-emeraldMetric/10 px-2.5 py-0.5 font-mono text-[11px] text-emeraldMetric"><span class="status-pulse relative h-1.5 w-1.5 rounded-full bg-emeraldMetric"></span>Completed · Dec 2026</span>
+      </div>
+      <h1 class="mt-5 max-w-5xl font-display text-4xl font-bold leading-tight tracking-tight text-offWhite sm:text-6xl sm:leading-[1.05]">
+        Who you write with shapes your h-index. <span class="text-cyanNode">Tight teams beat bridges.</span>
+      </h1>
+      <p class="mt-5 max-w-3xl text-base leading-relaxed text-mutedGray sm:text-lg">
+        Italian academic careers are partly decided by citation metrics. Using the co-authorship network of every researcher at an Italian university, I ask whether a researcher's position in that network goes with their h-index once field, rank and productivity are held equal.
+      </p>
+      <div class="mt-8 grid grid-cols-2 gap-4 border-y border-hairline py-5 font-mono text-xs sm:grid-cols-4">
+        <div><span class="block text-[10px] uppercase tracking-wider text-mutedGray">Author</span><span class="mt-1 block text-offWhite">Seif Jaber · solo project</span></div>
+        <div><span class="block text-[10px] uppercase tracking-wider text-mutedGray">Course</span><span class="mt-1 block text-offWhite">Applied Network Science, Corvinus</span></div>
+        <div><span class="block text-[10px] uppercase tracking-wider text-mutedGray">Data</span><span class="mt-1 block text-offWhite">38,220 researchers · 507,050 ties</span></div>
+        <div><span class="block text-[10px] uppercase tracking-wider text-mutedGray">Published</span><span class="mt-1 block text-offWhite">6 December 2026</span></div>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <span class="font-mono text-[10px] uppercase tracking-wider text-cyanNode">Q1 · Habilitation (ASN)</span>
+          <h2 class="mt-1 font-display text-lg font-bold text-offWhite">Does the h-index reward the team?</h2>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">Promotion needs the national habilitation, which in citation-based fields uses an h-index threshold. <strong class="text-offWhite">Answer:</strong> largely yes. Co-author count carries the link; being in the dense core adds nothing beyond it.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <span class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Q2 · PRIN grants</span>
+          <h2 class="mt-1 font-display text-lg font-bold text-offWhite">Bridges or tight teams?</h2>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">PRIN grants require units from at least two universities. <strong class="text-offWhite">Answer:</strong> tight teams. Clustering goes with higher impact; brokering and reaching across universities with slightly lower.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-5">
+          <span class="font-mono text-[10px] uppercase tracking-wider text-amber-300">Q3 · Promotion</span>
+          <h2 class="mt-1 font-display text-lg font-bold text-offWhite">Is the gender gap about impact?</h2>
+          <p class="mt-1 text-sm leading-relaxed text-mutedGray">Women are 45.5% of researchers but 27.0% of full professors. <strong class="text-offWhite">Answer:</strong> no, it's about rank. At equal rank and output, women's h-index is 4.6% higher.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORER -->
+    <section id="explore" class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">01 // Explore</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">See it inside any field</h2>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-mutedGray sm:text-base">Each dot is a researcher, linked to their co-authors in the same field. Pick a field and switch the colour between h-index and number of co-authors: in field after field, the two pictures look alike, and the high-impact researchers sit in the dense centre.</p>
+
+      <div class="mt-6 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+        <label class="block w-full lg:max-w-md">
+          <span class="font-mono text-[10px] uppercase tracking-wider text-mutedGray">Field (researchers shown)</span>
+          <select id="fx-field" class="mt-1 w-full rounded-lg border border-hairline bg-slateCard px-3 py-2.5 font-mono text-sm text-offWhite focus:border-cyanNode/60 focus:outline-none"><option>Loading…</option></select>
+        </label>
+        <div class="flex flex-wrap gap-3">
+          <div class="fx-seg" role="group" aria-label="Colour by">
+            <button type="button" data-colour="h" class="is-on">h-index</button>
+            <button type="button" data-colour="c">Co-authors</button>
+          </div>
+          <div class="fx-seg" role="group" aria-label="Show rank">
+            <button type="button" data-rank="all" class="is-on">All</button>
+            <button type="button" data-rank="R">Researchers</button>
+            <button type="button" data-rank="A">Associate</button>
+            <button type="button" data-rank="F">Full prof.</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 grid grid-cols-1 gap-5 lg:grid-cols-12">
+        <div class="lg:col-span-8 2xl:col-span-9">
+          <div id="fx-wrap" class="relative h-[420px] overflow-hidden rounded-xl border border-hairline bg-obsidian sm:h-[560px] lg:h-[680px]">
+            <canvas id="fx-canvas" class="block h-full w-full touch-none" style="cursor:grab" aria-label="Co-authorship network of the selected field"></canvas>
+            <div id="fx-tip" class="pointer-events-none absolute hidden rounded-md border border-hairline bg-slateCard/95 px-2.5 py-1.5 font-mono text-[11px] leading-relaxed text-mutedGray shadow-xl"></div>
+            <div id="fx-status" class="absolute inset-0 flex items-center justify-center font-mono text-xs text-mutedGray">Loading the network…</div>
+            <div class="absolute right-3 top-3 flex flex-col gap-1.5">
+              <button type="button" id="fx-in" class="fx-zoom" aria-label="Zoom in">+</button>
+              <button type="button" id="fx-out" class="fx-zoom" aria-label="Zoom out">−</button>
+              <button type="button" id="fx-reset" class="fx-zoom text-[10px]" aria-label="Reset view">⟲</button>
+            </div>
+            <div class="absolute bottom-3 left-3 rounded-md border border-hairline bg-slateCard/90 px-3 py-2">
+              <span id="fx-legend-label" class="block font-mono text-[10px] text-mutedGray">h-index percentile within the field</span>
+              <div class="mt-1.5 h-2 w-40 rounded-full sm:w-52" style="background:linear-gradient(90deg,#1E3A5F,#38BDF8,#FDE68A)"></div>
+              <div class="mt-1 flex justify-between font-mono text-[9px] text-mutedGray"><span>lowest</span><span>highest</span></div>
+            </div>
+          </div>
+          <p class="mt-2 font-mono text-[11px] text-mutedGray">Drag to move · scroll or pinch to zoom · tap a dot to highlight its co-authors. Dot size = number of co-authors.</p>
+        </div>
+
+        <aside class="space-y-4 lg:col-span-4 2xl:col-span-3">
+          <div class="rounded-xl border border-hairline bg-slateCard p-5">
+            <span class="font-mono text-[10px] uppercase tracking-wider text-cyanNode">Field</span>
+            <h3 id="fx-title" class="mt-1 font-display text-lg font-bold text-offWhite">…</h3>
+            <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2.5 font-mono text-xs">
+              <div><dt class="text-[10px] text-mutedGray">Shown</dt><dd><span id="fx-n" class="text-offWhite">–</span> <span class="text-mutedGray">of <span id="fx-nfield">–</span></span></dd></div>
+              <div><dt class="text-[10px] text-mutedGray">Co-author links</dt><dd id="fx-links" class="text-offWhite">–</dd></div>
+              <div><dt class="text-[10px] text-mutedGray">Median h-index</dt><dd id="fx-medh" class="text-offWhite">–</dd></div>
+              <div><dt class="text-[10px] text-mutedGray">Median co-authors</dt><dd id="fx-medc" class="text-offWhite">–</dd></div>
+              <div><dt class="text-[10px] text-mutedGray">Full professors</dt><dd id="fx-full" class="text-offWhite">–</dd></div>
+              <div><dt class="text-[10px] text-mutedGray">h vs co-authors (rank corr.)</dt><dd id="fx-rho" class="text-offWhite">–</dd></div>
+            </dl>
+          </div>
+          <div class="rounded-xl border border-hairline bg-slateCard p-5">
+            <span class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Median h-index in this field</span>
+            <div class="mt-3 grid grid-cols-2 gap-3">
+              <div class="rounded-lg border border-hairline bg-obsidian p-3"><p id="fx-low" class="font-display text-3xl font-bold text-mutedGray">–</p><p class="mt-1 text-[11px] leading-snug text-mutedGray">quarter with the fewest co-authors</p></div>
+              <div class="rounded-lg border border-cyanNode/40 bg-obsidian p-3"><p id="fx-high" class="font-display text-3xl font-bold text-cyanNode">–</p><p class="mt-1 text-[11px] leading-snug text-mutedGray">quarter with the most co-authors</p></div>
+            </div>
+            <p class="mt-3 text-[11px] leading-relaxed text-mutedGray">Raw medians, before holding rank and papers equal. The regression in 02 does that.</p>
+          </div>
+          <div id="fx-node" class="rounded-xl border border-hairline bg-slateCard p-5"></div>
+        </aside>
+      </div>
+      <p class="mt-4 max-w-4xl text-xs leading-relaxed text-mutedGray">Shown: the largest connected piece of each field within the analysis sample, laid out with a spring layout (as in Figure 2 of the report). 64 fields are included; fields whose largest piece has fewer than 25 researchers are left out, which removes all of law and most of the humanities, where researchers often publish alone and sit outside the main network. No names or universities are shown.</p>
+    </section>
+
+    <!-- FINDINGS -->
+    <section class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">02 // Findings</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">What I found</h2>
+
+      <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div class="rounded-xl border border-hairline bg-slateCard p-6">
+          <p class="font-display text-4xl font-bold tracking-tight text-offWhite">+124%</p>
+          <h3 class="mt-3 font-display text-base font-bold text-offWhite">The h-index is partly a team result</h3>
+          <p class="mt-2 text-sm leading-relaxed text-mutedGray">Going from the 25th to the 75th percentile of co-authors goes with a 124% higher h-index (95% CI 117–131%), in the same field and rank and with the same number of papers.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-6">
+          <p class="font-display text-4xl font-bold tracking-tight text-offWhite">+2.5% <span class="text-lg font-medium text-mutedGray">vs</span> −9.8%</p>
+          <h3 class="mt-3 font-display text-base font-bold text-offWhite">Closure fits, brokerage doesn't</h3>
+          <p class="mt-2 text-sm leading-relaxed text-mutedGray">Researchers whose co-authors also work together have higher impact; those bridging separate groups have lower. Cross-university reach: −4.0%. No interval crosses zero.</p>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-6">
+          <p class="font-display text-4xl font-bold tracking-tight text-offWhite">−4.0% <span class="text-lg font-medium text-mutedGray">→</span> +4.6%</p>
+          <h3 class="mt-3 font-display text-base font-bold text-offWhite">The gender gap is a rank gap</h3>
+          <p class="mt-2 text-sm leading-relaxed text-mutedGray">Women's raw h-index is 4.0% lower. Hold rank equal and the gap vanishes; at equal rank and output, women's h-index is 4.6% higher.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <!-- Effects chart -->
+        <div class="rounded-xl border border-hairline bg-slateCard p-5 sm:p-6">
+          <h3 class="font-display text-base font-bold text-offWhite">Change in h-index, 25th → 75th percentile of each measure</h3>
+          <p class="mt-1 text-xs text-mutedGray">Final model (G4): field, rank, papers, gender and the other measures held equal. Lines are 95% confidence intervals.</p>
+          <div class="mt-5 space-y-5">
+            <div>
+              <div class="flex items-baseline justify-between font-mono text-xs"><span class="text-offWhite">Co-authors</span><span class="text-cyanNode">+124%</span></div>
+              <div class="relative mt-1.5 h-5 rounded bg-obsidian">
+                <div class="absolute inset-y-1 left-0 rounded-r bg-cyanNode/80" style="width:88.6%"></div>
+                <div class="absolute top-1/2 h-px bg-offWhite" style="left:83.6%;width:10%"></div>
+                <div class="absolute inset-y-0.5 w-px bg-offWhite" style="left:83.6%"></div><div class="absolute inset-y-0.5 w-px bg-offWhite" style="left:93.6%"></div>
+              </div>
+              <div class="mt-1 flex justify-between font-mono text-[9px] text-mutedGray"><span>0%</span><span>own scale: 0–140%</span></div>
+            </div>
+            <div class="border-t border-hairline pt-4">
+              <p class="font-mono text-[10px] text-mutedGray">Smaller effects, scale −12% to +6%</p>
+              <div class="relative mt-3 space-y-4">
+                <div class="absolute inset-y-0 w-px bg-mutedGray/50" style="left:66.7%"></div>
+                <div>
+                  <div class="flex items-baseline justify-between font-mono text-xs"><span class="text-offWhite">Clustering (tight teams)</span><span class="text-emeraldMetric">+2.5%</span></div>
+                  <div class="relative mt-1.5 h-4"><div class="absolute inset-y-0.5 rounded-r bg-emeraldMetric/80" style="left:66.7%;width:13.9%"></div><div class="absolute top-1/2 h-px bg-offWhite" style="left:75%;width:11.7%"></div></div>
+                </div>
+                <div>
+                  <div class="flex items-baseline justify-between font-mono text-xs"><span class="text-offWhite">Cross-university share</span><span class="text-amber-300">−4.0%</span></div>
+                  <div class="relative mt-1.5 h-4"><div class="absolute inset-y-0.5 rounded-l bg-amber-400/80" style="left:44.5%;width:22.2%"></div><div class="absolute top-1/2 h-px bg-offWhite" style="left:35.6%;width:17.2%"></div></div>
+                </div>
+                <div>
+                  <div class="flex items-baseline justify-between font-mono text-xs"><span class="text-offWhite">Brokerage (bridging groups)</span><span class="text-amber-300">−9.8%</span></div>
+                  <div class="relative mt-1.5 h-4"><div class="absolute inset-y-0.5 rounded-l bg-amber-400/80" style="left:12.2%;width:54.5%"></div><div class="absolute top-1/2 h-px bg-offWhite" style="left:6.1%;width:12.2%"></div></div>
+                </div>
+              </div>
+              <div class="relative mt-1 h-3 font-mono text-[9px] text-mutedGray"><span class="absolute left-0">−12%</span><span class="absolute -translate-x-1/2" style="left:66.7%">0</span><span class="absolute right-0">+6%</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gender chart -->
+        <div class="rounded-xl border border-hairline bg-slateCard p-5 sm:p-6">
+          <h3 class="font-display text-base font-bold text-offWhite">Women vs men, % difference in h-index as controls are added</h3>
+          <p class="mt-1 text-xs text-mutedGray">Only the rank step (G2) is not significant. Women are 40.0% of the sample (11,735).</p>
+          <div class="mt-5 grid h-56 grid-cols-5 gap-2 sm:gap-3">
+            <div class="fx-gbar"><div class="fx-gpos"></div><div class="fx-gneg"><div class="bg-amber-400/85" style="height:40%"></div></div><span class="fx-gval">−4.0%</span></div>
+            <div class="fx-gbar"><div class="fx-gpos"></div><div class="fx-gneg"><div class="bg-amber-400/85" style="height:86%"></div></div><span class="fx-gval">−8.6%</span></div>
+            <div class="fx-gbar"><div class="fx-gpos"></div><div class="fx-gneg"><div class="bg-amber-400/40" style="height:9%"></div></div><span class="fx-gval">−0.9%</span></div>
+            <div class="fx-gbar"><div class="fx-gpos"><div class="bg-cyanNode/85" style="height:46%"></div></div><div class="fx-gneg"></div><span class="fx-gval">+4.6%</span></div>
+            <div class="fx-gbar"><div class="fx-gpos"><div class="bg-cyanNode/85" style="height:21%"></div></div><div class="fx-gneg"></div><span class="fx-gval">+2.1%</span></div>
+          </div>
+          <div class="mt-2 grid grid-cols-5 gap-2 text-center font-mono text-[10px] leading-tight text-mutedGray sm:gap-3">
+            <span>G0<br>raw</span><span>G1<br>+ field</span><span>G2<br>+ rank</span><span>G3<br>+ papers</span><span>G4<br>+ network</span>
+          </div>
+          <div class="mt-5 grid grid-cols-3 gap-2 border-t border-hairline pt-4 font-mono text-xs">
+            <div><span class="block text-[10px] text-mutedGray">Researchers</span><span class="text-offWhite">45.5% women</span></div>
+            <div><span class="block text-[10px] text-mutedGray">Associate prof.</span><span class="text-offWhite">42.8%</span></div>
+            <div><span class="block text-[10px] text-mutedGray">Full prof.</span><span class="text-amber-300">27.0%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-7">
+          <div class="border-l-2 border-cyanNode pl-5">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-cyanNode">Q1 · Network size and the core</span>
+            <p class="mt-1.5 text-sm leading-relaxed text-mutedGray">On its own, coreness (how deep in the dense core you sit) goes with a higher h-index (0.021 per k-core level). But it correlates 0.88 with co-author count, and once that is added coreness turns slightly negative (−0.011). <strong class="text-offWhite">Being in the core mostly means having many co-authors.</strong></p>
+          </div>
+          <div class="border-l-2 border-cyanNode pl-5">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-cyanNode">Q2 · Bridges or tight teams</span>
+            <p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Burt's brokerage theory says linking separate groups brings new ideas first; Coleman's closure says dense teams build trust. <strong class="text-offWhite">Closure fits these data.</strong> Cross-university share shows no link on its own, and turns negative only once co-authors, clustering and brokerage are held equal.</p>
+          </div>
+          <div class="border-l-2 border-cyanNode pl-5">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-cyanNode">Q3 · Gender</span>
+            <p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Women have slightly more co-authors (median 17 vs 15) and a slightly higher median h-index (16 vs 15). The raw gap comes from who is in which rank: <strong class="text-offWhite">the step to full professor is where to look.</strong> Women's co-authors go with a slightly smaller gain (interaction −0.013).</p>
+          </div>
+          <div class="border-l-2 border-hairline pl-5">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-mutedGray">Robustness</span>
+            <p class="mt-1.5 text-sm leading-relaxed text-mutedGray">The signs hold across four checks: coreness with co-authors controlled (R1), dropping the three least-covered areas (R2, N = 27,777), brokerage from 200 vs 700 sampled sources (R3), and clustering with co-authors held equal (R4).</p>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="rounded-xl border border-hairline bg-slateCard p-6">
+            <span class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Example · Genetics &amp; microbiology (05/I)</span>
+            <p class="mt-2 text-sm leading-relaxed text-mutedGray">The field's largest connected piece has 253 researchers. Colour them by h-index, then by co-authors, and the same people light up at the dense centre.</p>
+            <a href="?field=05/I#explore" class="mt-4 inline-block rounded-lg border border-cyanNode/50 bg-cyanNode/10 px-3.5 py-1.5 font-mono text-xs font-medium text-cyanNode transition-colors hover:bg-cyanNode hover:text-obsidian">Open it in the explorer →</a>
+          </div>
+          <figure class="mt-5 rounded-xl border border-hairline bg-slateCard p-4">
+            <img src="img/closure-vs-brokerage.png" width="717" height="378" loading="lazy" class="w-full rounded-lg bg-white" alt="Two ego networks with about the same number of co-authors: on the left all co-authors are linked to each other (clustering 1.0); on the right they are mostly unconnected (clustering 0.03).">
+            <figcaption class="mt-3 text-sm text-mutedGray"><strong class="text-offWhite">Closure vs brokerage.</strong> Two real researchers with 16 and 17 co-authors: one in a tight team (clustering 1.0), one bridging separate people (0.03).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIGURES -->
+    <section class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">03 // Figures</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">The evidence</h2>
+      <figure class="mt-8 rounded-xl border border-hairline bg-slateCard p-4">
+        <img src="img/degree-and-coverage.png" width="935" height="410" loading="lazy" class="w-full rounded-lg bg-white" alt="Left: degree distribution of the giant component on log axes, with a heavy tail up to 460 co-authors. Right: share of each area's researchers in the giant component, from 99.6% in medicine to 24.0% in law.">
+        <figcaption class="mt-3 text-sm text-mutedGray"><strong class="text-offWhite">Figure 1.</strong> (a) Most researchers have a few dozen co-authors; a few have hundreds. (b) Coverage of the giant component by area: almost everyone in medicine, chemistry and biology, but only about a quarter in literature and law.</figcaption>
+      </figure>
+      <div class="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2">
+        <figure class="rounded-xl border border-hairline bg-slateCard p-4">
+          <img src="img/field-05I-network.png" width="922" height="448" loading="lazy" class="w-full rounded-lg bg-white" alt="The same network of 253 genetics and microbiology researchers drawn twice, coloured by h-index percentile and by co-author percentile. The high values sit in the same dense centre.">
+          <figcaption class="mt-3 text-sm text-mutedGray"><strong class="text-offWhite">Figure 2.</strong> Genetics and microbiology (05/I), coloured by (a) h-index and (b) co-authors. The explorer above does this for 64 fields.</figcaption>
+        </figure>
+        <figure class="rounded-xl border border-hairline bg-slateCard p-4">
+          <img src="img/median-h-coreness-coauthors.png" width="919" height="360" loading="lazy" class="w-full rounded-lg bg-white" alt="Median h-index rises with coreness up to about k = 45 and then flattens, while it rises steadily with the number of co-authors on a log scale.">
+          <figcaption class="mt-3 text-sm text-mutedGray"><strong class="text-offWhite">Figure A3.</strong> Median h-index by coreness (left) and by co-authors (right). Both rise together, which is why coreness adds nothing once co-authors are counted.</figcaption>
+        </figure>
+      </div>
+      <figure class="mt-5 rounded-xl border border-hairline bg-slateCard p-4 md:max-w-2xl">
+        <img src="img/correlations.png" width="630" height="501" loading="lazy" class="w-full rounded-lg bg-white" alt="Correlation matrix of log h-index, coreness, log brokerage, cross-university share, log co-authors and log papers. Coreness and log co-authors correlate at 0.88.">
+        <figcaption class="mt-3 text-sm text-mutedGray"><strong class="text-offWhite">Figure A2.</strong> Correlations between the measures. Coreness and co-authors move together (0.88); brokerage runs against both.</figcaption>
+      </figure>
+    </section>
+
+    <!-- METHOD -->
+    <section class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">04 // Method</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">Data and method</h2>
+      <p class="mt-3 max-w-3xl text-sm leading-relaxed text-mutedGray sm:text-base">The network of <strong class="text-offWhite">Finocchi, Martino, Ranjbar &amp; Sinaimeri (2025)</strong> links every researcher employed at an Italian university to everyone they co-authored at least one paper with. Each researcher carries gender, rank, field, university, h-index, papers and citations.</p>
+
+      <div class="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <div class="overflow-hidden rounded-xl border border-hairline bg-slateCard">
+          <div class="border-b border-hairline px-5 py-3 font-mono text-[10px] uppercase tracking-wider text-cyanNode">Building the sample</div>
+          <table class="w-full text-left text-sm">
+            <tbody class="divide-y divide-hairline text-mutedGray">
+              <tr><td class="px-5 py-2.5">All researchers</td><td class="px-5 py-2.5 text-right font-mono text-offWhite">38,220</td></tr>
+              <tr><td class="px-5 py-2.5">In the giant component (84%, 99.9% of ties)</td><td class="px-5 py-2.5 text-right font-mono text-offWhite">32,200</td></tr>
+              <tr><td class="px-5 py-2.5">Impossible h-index (h &gt; papers or h² &gt; citations)</td><td class="px-5 py-2.5 text-right font-mono">−2,846</td></tr>
+              <tr><td class="px-5 py-2.5">Field code cut short</td><td class="px-5 py-2.5 text-right font-mono">−7</td></tr>
+              <tr><td class="px-5 py-2.5 font-semibold text-offWhite">Analysis sample</td><td class="px-5 py-2.5 text-right font-mono font-semibold text-cyanNode">29,359</td></tr>
+            </tbody>
+          </table>
+          <p class="border-t border-hairline px-5 py-3 text-xs text-mutedGray">The two checks are counted over all researchers. The rest of the network: 367 small components and 5,105 isolates. Density 0.001; mean co-authors 31.5 (median 17, max 460); clustering 0.281.</p>
+        </div>
+        <div class="overflow-hidden rounded-xl border border-hairline bg-slateCard">
+          <div class="border-b border-hairline px-5 py-3 font-mono text-[10px] uppercase tracking-wider text-cyanNode">Five position measures</div>
+          <dl class="divide-y divide-hairline text-sm">
+            <div class="px-5 py-2.5"><dt class="font-semibold text-offWhite">Co-authors</dt><dd class="text-mutedGray">Degree: how many people you have written with (logged).</dd></div>
+            <div class="px-5 py-2.5"><dt class="font-semibold text-offWhite">Coreness</dt><dd class="text-mutedGray">k-core number: how deep in the dense core you sit.</dd></div>
+            <div class="px-5 py-2.5"><dt class="font-semibold text-offWhite">Brokerage</dt><dd class="text-mutedGray">Mean betweenness of your ties, from 700 sampled sources (logged).</dd></div>
+            <div class="px-5 py-2.5"><dt class="font-semibold text-offWhite">Clustering</dt><dd class="text-mutedGray">Share of your co-authors who also work with each other.</dd></div>
+            <div class="px-5 py-2.5"><dt class="font-semibold text-offWhite">Cross-university share</dt><dd class="text-mutedGray">Share of your co-authors at another university.</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="mt-5 rounded-xl border border-hairline bg-obsidian p-5">
+        <span class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric">Model</span>
+        <p class="mt-2 font-mono text-xs leading-relaxed text-offWhite sm:text-sm">log(1 + h) ~ position measures + log papers + gender | field + rank</p>
+        <p class="mt-2 text-xs leading-relaxed text-mutedGray">Ordinary least squares with field and rank fixed effects (pyfixest), standard errors clustered by university. Effects are reported as the % change in h-index when a measure moves from its 25th to its 75th percentile. All results are associations in one cross-section, not causal effects.</p>
+      </div>
+    </section>
+
+    <!-- IMPLICATIONS -->
+    <section class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">05 // Implications</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">What it means, and what it doesn't show</h2>
+      <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div class="rounded-xl border border-hairline bg-slateCard p-6">
+          <h3 class="font-display text-lg font-bold text-offWhite">For policy</h3>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-mutedGray">
+            <li><strong class="text-offWhite">Habilitation (ASN):</strong> an h-index threshold partly rewards the team. Reading it against co-author count and field norms would be fairer, especially where people write alone. Collaboration counts should not be scored directly, or names would be added without real work.</li>
+            <li><strong class="text-offWhite">PRIN grants:</strong> these data don't show that reaching across universities goes with higher impact; cohesive teams do. No grant data are used, so this doesn't evaluate PRIN, but the multi-university rule should be tested rather than assumed.</li>
+            <li><strong class="text-offWhite">Promotion:</strong> the gap sits at rank, so the step from associate to full professor is where to look.</li>
+          </ul>
+        </div>
+        <div class="rounded-xl border border-hairline bg-slateCard p-6">
+          <h3 class="font-display text-lg font-bold text-offWhite">Limitations</h3>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-mutedGray">
+            <li><strong class="text-offWhite">Association, not causation.</strong> High-impact researchers may attract co-authors, not only the reverse.</li>
+            <li><strong class="text-offWhite">No age or career length.</strong> Rank captures seniority only partly; part of the gender pattern may be a generation effect.</li>
+            <li><strong class="text-offWhite">Uneven coverage.</strong> Many humanities and law researchers fall outside the giant component.</li>
+            <li><strong class="text-offWhite">Italian universities only.</strong> Co-authors abroad or outside universities are not in the network.</li>
+            <li><strong class="text-offWhite">Approximate brokerage,</strong> estimated from 700 sampled sources.</li>
+            <li><strong class="text-offWhite">Gender as recorded,</strong> binary in the data.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT -->
+    <section class="border-t border-hairline py-16">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">06 // Next questions</span>
+      <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-offWhite sm:text-3xl">Five questions that follow</h2>
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div class="rounded-xl border border-dashed border-hairline p-5"><span class="font-mono text-[10px] text-cyanNode">01 · CAUSE</span><p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Does gaining a co-author lead to more citations later? The dataset's time-stamped ties would allow following this over time.</p></div>
+        <div class="rounded-xl border border-dashed border-hairline p-5"><span class="font-mono text-[10px] text-cyanNode">02 · CAREER STAGE</span><p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Does closure pay off more early or late in a career? Needs career length, such as the year of first publication.</p></div>
+        <div class="rounded-xl border border-dashed border-hairline p-5"><span class="font-mono text-[10px] text-cyanNode">03 · BROKERAGE</span><p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Do brokers publish more novel work that is cited only later? Topic diversity and longer citation windows could test it.</p></div>
+        <div class="rounded-xl border border-dashed border-hairline p-5"><span class="font-mono text-[10px] text-cyanNode">04 · GRANTS</span><p class="mt-1.5 text-sm leading-relaxed text-mutedGray">Do PRIN multi-university teams become lasting teams? Match funded projects to the network before and after.</p></div>
+        <div class="rounded-xl border border-dashed border-hairline p-5"><span class="font-mono text-[10px] text-cyanNode">05 · PROMOTION</span><p class="mt-1.5 text-sm leading-relaxed text-mutedGray">With the same network and output, are women promoted to full professor less often? Link ASN outcomes to the network.</p></div>
+      </div>
+    </section>
+
+    <!-- CITE -->
+    <section id="cite" class="border-t border-hairline py-16">
+      <div class="rounded-xl border border-hairline bg-obsidian p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="font-mono text-xs text-cyanNode">Cite this work</span>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="copy-citation" class="rounded border border-hairline bg-slateCard px-2.5 py-1 font-mono text-[11px] text-offWhite transition-colors hover:border-cyanNode/60">Copy citation</button>
+            <a href="https://colab.research.google.com/drive/1Xn5sYjjqqM-u6zTkooZj8kNuUdGi3X3z?usp=sharing" target="_blank" rel="noopener noreferrer" class="rounded border border-hairline bg-slateCard px-2.5 py-1 font-mono text-[11px] text-offWhite transition-colors hover:border-cyanNode/60">Code (Colab) ↗</a>
+            <a href="https://doi.org/10.5061/dryad.wpzgmsbwj" target="_blank" rel="noopener noreferrer" class="rounded border border-hairline bg-slateCard px-2.5 py-1 font-mono text-[11px] text-offWhite transition-colors hover:border-cyanNode/60">Data (Dryad) ↗</a>
+          </div>
+        </div>
+        <p id="citation-text" class="mt-3 break-words font-mono text-[12px] leading-relaxed text-mutedGray">Jaber, S. (2026). Network position and scientific impact in Italian academia. Project report, Applied Network Science, Corvinus University of Budapest. https://seifjaber.com/research/italian-academics/</p>
+      </div>
+      <details class="mt-5 text-sm text-mutedGray">
+        <summary class="cursor-pointer font-mono text-xs text-offWhite">Main sources</summary>
+        <ul class="mt-3 list-disc space-y-1.5 pl-5">
+          <li>Finocchi, I., Martino, A., Ranjbar, F. &amp; Sinaimeri, B. (2025). Data cleaning and enrichment through data integration: networking the Italian academia. <em>Scientific Data</em>, 12, 311.</li>
+          <li>Hirsch, J. E. (2005). An index to quantify an individual's scientific research output. <em>PNAS</em>, 102(46).</li>
+          <li>Burt, R. S. (1992). <em>Structural Holes</em>. Harvard University Press.</li>
+          <li>Coleman, J. S. (1988). Social capital in the creation of human capital. <em>American Journal of Sociology</em>.</li>
+          <li>Wuchty, S., Jones, B. F. &amp; Uzzi, B. (2007). The increasing dominance of teams in production of knowledge. <em>Science</em>, 316.</li>
+          <li>Law 240/2010, art. 16; DM 120/2016; DM 602/2016 (national habilitation). Bando PRIN 2022, DD n. 104, 2 February 2022.</li>
+        </ul>
+      </details>
+    </section>
+
+
+    <footer id="contact" class="border-t border-hairline py-14">
+      <div class="rounded-2xl border border-hairline bg-slateCard p-6 sm:p-10">
+        <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
+          <div class="md:col-span-7">
+            <span class="font-mono text-xs uppercase tracking-widest text-emeraldMetric">03 // Connect</span>
+            <h2 class="mt-2 font-display text-2xl font-bold text-offWhite sm:text-3xl">
+              Let’s talk search, data, or AI and work.
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-mutedGray sm:text-base">
+              Working on SEO, data or how AI is changing jobs, or want to collaborate on research? Reach out directly.
+            </p>
+          </div>
+
+          <div class="flex flex-col items-start gap-3 md:col-span-5 md:items-end">
+            <button
+              type="button"
+              onclick="copyEmail()"
+              class="inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-offWhite px-5 py-3 font-mono text-xs font-semibold text-obsidian transition-all hover:bg-cyanNode md:w-auto"
+            >
+              <span>seifjaber97@gmail.com</span>
+              <span class="rounded bg-obsidian/10 px-1.5 py-0.5 text-[10px]">COPY</span>
+            </button>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1 font-mono text-xs text-mutedGray">
+              <a href="https://github.com/seifjaber97" target="_blank" rel="noopener noreferrer" class="rounded-md border border-hairline bg-obsidian px-3 py-1.5 transition-colors hover:border-cyanNode/50 hover:text-offWhite">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/seif-jaber/" target="_blank" rel="noopener noreferrer" class="rounded-md border border-hairline bg-obsidian px-3 py-1.5 transition-colors hover:border-cyanNode/50 hover:text-offWhite">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Colophon Bottom Bar -->
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-hairline/60 pt-6 font-mono text-xs text-mutedGray sm:flex-row">
+        <div>
+          © <span id="currentYear">2026</span> Seif Jaber · <span class="text-offWhite">seifjaber.com</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 flex translate-y-4 items-center gap-2.5 rounded-lg border border-emeraldMetric/40 bg-slateCard px-4 py-2.5 font-mono text-xs text-offWhite opacity-0 shadow-xl transition-all duration-300">
+    <span class="h-2 w-2 rounded-full bg-emeraldMetric"></span>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <script>
+    // Copy email (footer button) and the small confirmation message
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      setTimeout(() => toast.classList.add('opacity-0', 'translate-y-4'), 2600);
+    }
+    function copyEmail() {
+      const email = 'seifjaber97@gmail.com';
+      if (navigator.clipboard) navigator.clipboard.writeText(email).then(() => showToast('Copied ' + email + ' to clipboard'));
+    }
+    // Mobile menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileMenuBtn.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileNav.classList.add('hidden')));
+  </script>
+  <script>
+    document.getElementById('copy-citation').addEventListener('click', () => {
+      const t = document.getElementById('citation-text').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => showToast('Citation copied'));
+    });
+  </script>
+  <script src="fields.js?v=2"></script>
+</body>
+</html>

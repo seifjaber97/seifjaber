@@ -108,6 +108,30 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         ]
       },
       {
+        id: 'italian-academics',
+        category: 'research',
+        categoryLabel: 'Academic Research',
+        title: 'Network Position and Scientific Impact in Italian Academia',
+        metric: '+124% h-index with more co-authors',
+        summary: 'In the co-authorship network of 38,220 Italian academics, the h-index tracks how many people you write with and how tight that team is. Bridging between groups does not pay off.',
+        badges: ['Field Explorer', 'Report'],
+        stack: ['Python', 'NetworkX', 'pyfixest', 'Network Science'],
+        problem: 'Italian careers lean on citation metrics: the national habilitation (ASN) uses an h-index threshold, and PRIN grants require teams from at least two universities. Both rules assume something about how collaboration relates to impact, and women are 45.5% of researchers but 27.0% of full professors.',
+        method: 'The co-authorship network of every researcher at an Italian university (Finocchi et al. 2025): 38,220 people and 507,050 ties. In the 29,359-researcher giant component, five position measures (co-authors, coreness, brokerage, clustering, cross-university share) enter fixed-effects regressions of log(1 + h-index) with field and rank fixed effects, papers and gender, clustered by university.',
+        chartLabel: 'Change in h-index, 25th to 75th percentile of each measure',
+        bars: [
+          { label: 'Co-authors', value: 100, display: '+124%', color: 'bg-cyanNode' },
+          { label: 'Brokerage', value: 9.8, display: '−9.8%', color: 'bg-amber-400' },
+          { label: 'Cross-university share', value: 4, display: '−4.0%', color: 'bg-amber-400' },
+          { label: 'Clustering (tight teams)', value: 2.5, display: '+2.5%', color: 'bg-emeraldMetric' }
+        ],
+        outcome: 'Co-author count drives the link between network position and h-index; coreness adds nothing once it is held equal. Tight teams go with higher impact and bridging with lower, so the data fit closure, not brokerage. Women’s 4.0% lower raw h-index becomes 4.6% higher at equal rank and output, placing the gender gap in promotion rather than in impact.',
+        bibtex: `@techreport{jaber2026network,\n  title       = {Network Position and Scientific Impact in Italian Academia},\n  author      = {Jaber, Seif},\n  institution = {Corvinus University of Budapest},\n  type        = {Project report, Applied Network Science},\n  year        = {2026},\n  url         = {https://seifjaber.com/research/italian-academics/}\n}`,
+        links: [
+          { label: 'Open Project & Field Explorer', url: 'research/italian-academics/' }
+        ]
+      },
+      {
         id: 'replaced-assisted',
         category: 'research',
         categoryLabel: 'Academic Research',
@@ -185,6 +209,14 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         detail: '720 occupations, two exposure measures, and an open job lookup on this site.',
         metric: '52% vs 28% trapped',
         linkedProjectId: 'capability-usage'
+      },
+      {
+        type: 'achievement',
+        kicker: 'PROJECT REPORT · DEC 2026',
+        title: 'Network position and scientific impact in Italian academia',
+        detail: '38,220 researchers, five network measures, and a field-by-field network explorer on this site.',
+        metric: '+124% h-index',
+        linkedProjectId: 'italian-academics'
       },
       {
         type: 'achievement',
