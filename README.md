@@ -41,3 +41,7 @@ Applied Network Science project: network position and h-index in Italian academi
 - `fields.js` — the field network explorer
 - `data/` — one small file per field (64 fields) plus `index.json`; made from Coauthorship_Network_AGG.graphml (no names or universities)
 - `img/` — figures from the report
+
+## Experience page extras
+- `assets/Seif_Jaber-CV.pdf` — the CV behind every "Download CV" button. Replace this file (same name) to update it.
+- `assets/aura/` — AURA screenshots (demo data). The list and captions are at the bottom of `experience/index.html` (AURA_SHOTS).

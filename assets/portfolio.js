@@ -19,70 +19,76 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         id: 'aura',
         category: 'ai',
         categoryLabel: 'Applied AI & ML',
-        title: 'AURA: AI-Powered SEO Automation Platform at EF',
-        metric: 'Built & launched at EF',
-        summary: 'AURA (Automated URL Review & Analysis) is an internal platform I built and launched to automate technical SEO, content and performance work across EF\'s multi-market websites.',
-        badges: ['Internal Platform', 'LLMs'],
-        stack: ['LLMs', 'AI Agents', 'GSC', 'GA4', 'Authoritas'],
-        problem: 'Large, multi-market websites need the same SEO checks, reports and fixes over and over. Doing them by hand is slow and inconsistent from one market to the next.',
-        method: 'An application that automates technical SEO audits, content creation, GEO brand tracking, organic performance analysis (connected to Google Search Console, GA4 and Authoritas), QA, sitemap maintenance, page database checks and redirect workflows. LLMs generate context-aware recommendations aligned with EF\'s brand and SEO standards. Built to be modular and extensible for adoption across teams.',
-        chartLabel: '',
-        bars: [],
-        outcome: 'Reduced manual SEO effort, made audits more consistent, and enabled faster decisions for large, multi-market websites.',
-        links: []
+        title: 'AURA: Running a Global SEO Strategy Across 250+ Websites',
+        metric: 'A week of audit work → one click',
+        summary: 'AURA is the internal platform I built at EF to run SEO strategy at global scale: technical audits, AI-suggested fixes, content localisation, AI-search (GEO) tracking and performance analysis for every market at once.',
+        badges: ['Internal Platform', 'LLMs', 'GEO'],
+        stack: ['LLMs', 'AI Agents', 'Search Console', 'GA4', 'CMS integration'],
+        problem: 'I lead SEO for 250+ websites. A technical audit took about a week per market, so one strategy could not be applied and checked everywhere, and there were no extra people to do it by hand.',
+        method: 'One platform that finds technical SEO issues automatically, uses AI to suggest the fix and connects to the CMS to resolve it; writes and localises content from each market\'s keywords; tracks brand mentions in AI answers (GEO); analyses performance from Search Console and GA4; finds content gaps, opportunities and duplicates across markets; and automates website migrations.',
+        chartLabel: 'Average technical SEO health across markets',
+        bars: [
+          { label: 'Before', value: 40, display: '40 / 100', color: 'bg-mutedGray' },
+          { label: 'After', value: 60, display: '60 / 100', color: 'bg-emeraldMetric' }
+        ],
+        outcome: 'Audits that took a week per market now run in one click, average technical SEO health rose from 40 to 60, and AURA covers work that would otherwise need another hire. Teams outside SEO have asked to use it, moving SEO knowledge from one central team to everyone who needs it.',
+        links: [
+          { label: 'See AURA on the Experience page', url: 'experience/#aura' }
+        ]
       },
       {
         id: 'skincare-growth',
         category: 'seo',
-        categoryLabel: 'Technical SEO & Data',
-        title: 'Organic Growth for a Leading Skincare Brand',
-        metric: '+35% organic traffic',
-        summary: 'Two years of SEO strategy, technical fixes and content optimisation for a leading skincare brand at Publicis Groupe Hungary.',
-        badges: ['Client Work', 'Publicis'],
-        stack: ['Technical SEO', 'Keyword Research', 'GA4', 'Search Console', 'Python'],
-        problem: 'A large brand site with technical errors holding back organic visibility, and product pages that needed to turn search traffic into buy-now clicks.',
-        method: 'Comprehensive technical audits for crawlability, indexation and performance; keyword research and content optimisation; regular reporting in Google Analytics, Search Console and Looker Studio; and close work with content, UX and development teams to ship the fixes.',
-        chartLabel: 'Results within 2 years',
+        categoryLabel: 'SEO Strategy',
+        title: 'Market-by-Market SEO Strategy for a Leading Beiersdorf Skincare Brand',
+        metric: '+44% organic in Thailand',
+        summary: 'At Publicis Groupe I built and led the SEO strategy for a leading Beiersdorf skincare brand at global, regional and local level, with a separate market strategy for MENA, Thailand, South Africa and India.',
+        badges: ['Client Work', 'Publicis', 'International'],
+        stack: ['Market Strategy', 'Technical SEO', 'Content Plans', 'Forecasting', 'GA4'],
+        problem: 'One brand, very different markets: each had its own search demand, competitors and technical issues, and the brand needed growth it could see market by market.',
+        method: 'For each market: a sitewide technical audit, keyword research and a content plan sized to that market\'s potential, performance forecasting with machine learning, and weekly calls with the client to steer the work with content, UX and development teams.',
+        chartLabel: 'Organic growth by market, from my market strategies',
         bars: [
-          { label: 'Organic traffic', value: 35, display: '+35%', color: 'bg-emeraldMetric' },
-          { label: 'Buy-now click conversions', value: 100, display: '+100%', color: 'bg-cyanNode' },
-          { label: 'Site errors', value: 55, display: '−55%', color: 'bg-emeraldMetric' }
+          { label: 'Thailand', value: 44, display: '+44%', color: 'bg-emeraldMetric' },
+          { label: 'MENA', value: 35, display: '+35%', color: 'bg-emeraldMetric' },
+          { label: 'South Africa', value: 15, display: '+15%', color: 'bg-emeraldMetric' },
+          { label: 'India', value: 6, display: '+6%', color: 'bg-emeraldMetric' }
         ],
-        outcome: 'Organic traffic up more than 35% and buy-now click conversions more than doubled within two years, with 55% fewer site errors after resolving critical technical SEO issues.',
+        outcome: 'Organic growth in every market I led, buy-now click conversions more than doubled and site errors fell by 55%. Because of these results the brand gave Publicis 4 more markets, and the account was retained.',
         links: []
       },
       {
         id: 'predictive-seo',
         category: 'ai',
         categoryLabel: 'Applied AI & ML',
-        title: 'Python Automation & Predictive SEO',
-        metric: 'Hours saved every week',
-        summary: 'Self-initiated Python scripts that automated repetitive SEO tasks, plus machine learning to predict SEO performance trends.',
+        title: 'Screaming Cat, NeuraSJ & Predictive SEO',
+        metric: 'More projects, same team',
+        summary: 'Tools I built at Publicis to scale strategy work: Screaming Cat for technical audits, NeuraSJ with over 20 AI agents for keyword research, content briefs and presentation story flow, and machine learning forecasts.',
         badges: ['Own Initiative', 'Publicis'],
-        stack: ['Python', 'SQL', 'Machine Learning', 'Databases'],
-        problem: 'Repetitive SEO tasks took hours of manual work each week and left room for errors in client data.',
-        method: 'Wrote Python scripts to automate repetitive SEO tasks, researched and applied machine learning algorithms to predict SEO performance trends, and designed a database to store, retrieve and analyse client data.',
+        stack: ['Python', 'AI Agents', 'SQL', 'Machine Learning'],
+        problem: 'Strategy work (audits, keyword research, briefs, client presentations) took so many hours that the team could only take on a limited number of projects.',
+        method: 'Screaming Cat automated technical audits, including 404 redirect handling and internal link checks. NeuraSJ, a system of over 20 AI agents, automated keyword research, content strategy briefs and presentation story flow. A database kept clients\' GA3 data before Google shut it down, so the team could query it instead of searching Excel files, and machine learning forecast performance.',
         chartLabel: '',
         bars: [],
-        outcome: 'Saved the team hours per week and improved data accuracy.',
+        outcome: 'The team took on more projects with the same number of people, and clients got forecasts alongside every strategy.',
         links: []
       },
       {
         id: 'agency-seo',
         category: 'seo',
-        categoryLabel: 'Technical SEO & Data',
-        title: 'Agency SEO & Team Leadership at Coalition Technologies',
-        metric: '95%+ client retention',
-        summary: 'Data-driven SEO strategies, technical audits and reporting for agency clients, while leading a team of four junior SEO specialists.',
+        categoryLabel: 'SEO Strategy',
+        title: 'SEO Strategy for 170 Clients at Coalition Technologies',
+        metric: '$300K+/month new business',
+        summary: 'SEO strategies for 170 clients, including Roku, Paul Mitchell, Rocketbook and Blendjet, plus the sales audits that won new business for the agency.',
         badges: ['Client Work', 'Team Lead'],
-        stack: ['Ahrefs', 'SEMrush', 'Screaming Frog', 'Looker Studio', 'Python'],
-        problem: 'Agency clients needed measurable organic growth, clear reporting and quick technical fixes, across many different sites at once.',
-        method: 'Designed SEO strategies, ran technical audits (crawlability, indexation, performance), reported with Google Analytics, Search Console and Looker Studio, and mentored, reviewed and trained a team of four junior specialists. Used Python to process large Excel files.',
+        stack: ['Strategy', 'Sales Audits', 'Prophet Forecasting', 'Ahrefs', 'SEMrush'],
+        problem: 'Agency clients needed measurable organic growth, and prospects needed a believable forecast of what SEO would bring before signing.',
+        method: 'Designed and led the SEO strategy for each of my clients, and led sales audits, including for Roku and Paul Mitchell. Replaced the old forecast (search volume × ranking position) with time-series forecasting in Prophet. Led a team of four junior SEO analysts.',
         chartLabel: 'Client results',
         bars: [
-          { label: 'Client retention', value: 95, display: '95%+', color: 'bg-emeraldMetric' }
+          { label: 'Client retention (170 clients)', value: 95, display: '95%', color: 'bg-emeraldMetric' }
         ],
-        outcome: 'Kept client retention above 95% and helped secure over $300,000 in new business through SEO audits and insights that drove client acquisition.',
+        outcome: 'Kept 95% of 170 clients, and the sales audits I led won over $300K a month in new business for the agency. Promoted from junior to senior within four months.',
         links: []
       },
       {
@@ -148,22 +154,6 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         links: [
           { label: 'See Part 1', url: 'research/ai-exposure/' }
         ]
-      },
-      {
-        id: 'marketing-tool',
-        category: 'ai',
-        categoryLabel: 'Applied AI & ML',
-        title: 'AI-Powered Digital Marketing for Business Owners',
-        metric: 'Launching 2027',
-        summary: 'My own subscription tool that connects to your data sources and automates SEO first, then more of digital marketing, so business owners and freelancers can rely less on agencies.',
-        badges: ['In Development'],
-        stack: ['AI', 'SEO Automation', 'SaaS'],
-        problem: 'Small businesses and freelancers often depend on agencies for SEO and marketing they could run themselves with the right tooling.',
-        method: 'Built step by step, starting with automating SEO processes, on a tool developed over about three years.',
-        chartLabel: '',
-        bars: [],
-        outcome: 'Launching as a subscription product in 2027.',
-        links: []
       }
     ];
 
@@ -176,19 +166,27 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         type: 'role',
         domain: 'seo',
         period: 'OCT 2025 — PRESENT',
-        badge: 'SEO Leadership',
+        badge: 'Global SEO strategy',
         title: 'Search Engine Optimization Manager',
-        org: 'EF · Full-time',
+        org: 'EF Education First · Full-time',
         logo: 'ef',
-        description: 'Leading SEO across EF\'s 50+ market websites, and building the internal tooling that automates technical SEO, content and performance analysis at that scale.',
-        stack: ['Technical SEO', 'International SEO', 'LLMs', 'AI Agents', 'Automation']
+        description: 'I lead SEO for over 250 websites: technical SEO for the language-abroad division\'s 55 markets, plus requests from EF\'s other divisions. With no extra headcount, I built AURA to run one global SEO strategy across every market. Managing one team member.',
+        stack: ['Global SEO Strategy', 'Technical SEO', 'GEO / AI search', 'LLMs', 'Automation']
+      },
+      {
+        type: 'achievement',
+        kicker: 'GLOBAL STRATEGY · EF',
+        title: 'Average technical SEO health up from 40 to 60',
+        detail: 'Across markets, from the technical strategy I set and run through AURA.',
+        metric: '40 → 60',
+        linkedProjectId: 'aura'
       },
       {
         type: 'achievement',
         kicker: 'INTERNAL PLATFORM · EF',
-        title: 'Built and launched AURA, an AI-powered SEO automation platform',
-        detail: 'Automated audits, content, GEO brand tracking, performance analysis (GSC, GA4, Authoritas), QA, sitemaps and redirects.',
-        metric: 'Live',
+        title: 'Built AURA: a week of audit work per market became one click',
+        detail: 'Audits, AI-suggested fixes sent to the CMS, content localisation, GEO tracking, performance analysis and migrations, for every market. Covers work that would otherwise need another hire.',
+        metric: 'Week → 1 click',
         linkedProjectId: 'aura'
       },
       {
@@ -230,57 +228,89 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         type: 'role',
         domain: 'seo',
         period: 'MAY 2026 — SEP 2026',
-        badge: 'Contract',
+        badge: 'Market strategy',
         title: 'Search Engine Optimization Consultant',
         org: 'Altibbi · Contract · Remote',
         logo: 'altibbi',
-        description: 'SEO consulting on a remote contract.',
-        stack: ['SEO']
+        description: 'SEO strategy for a very large medical website with over 1.2 million pages, focused on internal linking and getting the most important pages indexed.',
+        stack: ['Technical SEO', 'Internal Linking', 'Indexation', 'Large Sites']
+      },
+      {
+        type: 'achievement',
+        kicker: 'MARKET STRATEGY · ALTIBBI',
+        title: 'Indexation of important pages up by as much as 12%',
+        detail: 'On a site of 1.2M+ pages, by cutting internal linking errors.',
+        metric: 'Up to +12%',
+        linkedProjectId: null
       },
       {
         type: 'role',
         domain: 'seo',
         period: 'JAN 2023 — SEP 2025',
-        badge: 'Agency SEO',
+        badge: 'Global, regional & local',
         title: 'Senior SEO Strategist · SEO Strategist',
         org: 'Publicis Groupe Hungary · Budapest',
         logo: 'publicis',
-        description: 'Data-driven SEO strategies, technical audits, keyword research and content optimisation for clients; primary SEO contact for key accounts, working with content, UX and development teams. Promoted to Senior SEO Strategist in October 2024.',
-        stack: ['GA4', 'Search Console', 'Looker Studio', 'Python', 'SQL', 'JIRA']
+        description: 'Built and led SEO strategy for a leading Beiersdorf skincare brand at global, regional and local level, leading MENA, South Africa, India and Thailand, plus clients across Asia and Europe. Ran the weekly client calls, created international strategies across SEO, PPC and social, and reviewed a junior\'s work. Promoted to Senior SEO Strategist in October 2024.',
+        stack: ['International SEO', 'Market Strategy', 'Content Plans', 'Forecasting', 'Python', 'SQL']
       },
       {
         type: 'achievement',
-        kicker: 'CLIENT RESULT · 2023–2025',
-        title: 'Organic growth for a leading skincare brand',
-        detail: '+100% buy-now click conversions and 55% fewer site errors within two years.',
-        metric: '+35% organic traffic',
+        kicker: 'MARKET STRATEGIES · 2023–2025',
+        title: 'Organic growth in every market I led for the brand',
+        detail: 'Thailand +44%, MENA +35%, South Africa +15%, India +6%; buy-now clicks more than doubled.',
+        metric: 'Up to +44%',
+        linkedProjectId: 'skincare-growth'
+      },
+      {
+        type: 'achievement',
+        kicker: 'NEW BUSINESS · PUBLICIS',
+        title: 'The brand gave us 4 more markets because of the results',
+        detail: 'Organic wins in the markets I led brought more of the brand\'s markets to the agency.',
+        metric: '+4 markets',
         linkedProjectId: 'skincare-growth'
       },
       {
         type: 'achievement',
         kicker: 'OWN INITIATIVE · PUBLICIS',
-        title: 'Python automation and predictive SEO',
-        detail: 'Scripts that automated repetitive SEO tasks, machine learning for performance trends, and a client-data database.',
-        metric: 'Hours saved weekly',
+        title: 'Built Screaming Cat and NeuraSJ (20+ AI agents)',
+        detail: 'Automated audits, keyword research, content briefs and presentation story flow, so the team took on more projects with the same people.',
+        metric: 'More projects',
         linkedProjectId: 'predictive-seo'
+      },
+      {
+        type: 'achievement',
+        kicker: 'TEAM · PUBLICIS',
+        title: 'Highest team review rating: 4.6',
+        detail: 'From sharing tips and training with the team every week.',
+        metric: '4.6 / 5',
+        linkedProjectId: null
       },
       {
         type: 'role',
         domain: 'seo',
         period: 'AUG 2019 — JAN 2023',
-        badge: 'Agency SEO',
+        badge: 'Client strategy',
         title: 'Senior SEO Analyst · SEO Analyst',
         org: 'Coalition Technologies · Remote',
         logo: 'coalition',
-        description: 'SEO strategy, technical audits and reporting for agency clients. As Senior SEO Analyst, led a team of four junior SEO specialists through mentoring, work reviews and training.',
-        stack: ['Ahrefs', 'SEMrush', 'Screaming Frog', 'Looker Studio', 'Basecamp']
+        description: 'SEO strategy for 170 clients, including Roku, Paul Mitchell, Rocketbook and Blendjet, and the sales audits that won new business. Promoted from junior to senior within four months, then led a team of four junior SEO analysts.',
+        stack: ['SEO Strategy', 'Sales Audits', 'Prophet', 'Ahrefs', 'SEMrush', 'Screaming Frog']
       },
       {
         type: 'achievement',
-        kicker: 'CLIENT RESULTS · 2020–2023',
-        title: 'Client retention and new business',
-        detail: 'Helped secure over $300,000 in new business through SEO audits and insights.',
-        metric: '95%+ retention',
+        kicker: 'NEW BUSINESS · COALITION',
+        title: 'Sales audits that won over $300K a month in new business',
+        detail: 'Including the audits I led for Roku and Paul Mitchell, with Prophet time-series forecasts replacing volume × position estimates.',
+        metric: '$300K+/month',
+        linkedProjectId: 'agency-seo'
+      },
+      {
+        type: 'achievement',
+        kicker: 'CLIENT STRATEGY · COALITION',
+        title: '95% client retention across 170 clients',
+        detail: 'Clients stayed because the strategies delivered.',
+        metric: '95%',
         linkedProjectId: 'agency-seo'
       },
       {
@@ -291,8 +321,8 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         title: 'Software Engineer',
         org: 'dbSeer · Jordan',
         logo: 'dbseer',
-        description: 'Software engineering with a focus on data analytics and programming.',
-        stack: ['Data Analytics', 'Programming']
+        description: 'Dashboards in Logi Analytics and Power BI, SQL reporting, and website redesigns that improved navigation and search rankings.',
+        stack: ['SQL', 'Power BI', 'Logi Analytics', 'Web Development']
       },
       {
         type: 'role',
@@ -302,14 +332,14 @@ const SITE_ROOT = document.currentScript.src.replace(/assets\/portfolio\.js.*$/,
         title: 'Service Officer',
         org: 'Jumshat Consultations & Solutions · Amman, Jordan',
         logo: 'jumshat',
-        description: 'Internship covering dashboards and marketing analytics.',
-        stack: ['Dashboards', 'Marketing Analytics']
+        description: 'The only candidate hired from a group of 10 graduate students, while still in my second year of university. Guided two trainees to pass the ITIL Foundation exam.',
+        stack: ['IT Service Management', 'Client Follow-up', 'Dashboards']
       },
       {
         type: 'achievement',
         kicker: 'CERTIFICATION',
         title: 'ITIL® Foundation Certificate in IT Service Management',
-        detail: 'Earned during the internship at Jumshat.',
+        detail: 'Its change-management ideas later helped me lead a client through the shift to AI search.',
         metric: 'ITIL® Foundation',
         linkedProjectId: null
       }

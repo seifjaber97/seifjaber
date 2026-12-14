@@ -453,13 +453,13 @@
         <!-- Domain Lens Filter Bar -->
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by domain">
           <button type="button" data-filter="all" class="filter-btn active rounded-lg border border-cyanNode/60 bg-cyanNode/15 px-3.5 py-2 font-mono text-xs font-medium text-cyanNode transition-all">
-            All (8)
+            All (7)
           </button>
           <button type="button" data-filter="ai" class="filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">
             Applied AI &amp; ML
           </button>
           <button type="button" data-filter="seo" class="filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">
-            Technical SEO &amp; Data
+            SEO Strategy
           </button>
           <button type="button" data-filter="research" class="filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">
             Academic Research
@@ -658,7 +658,7 @@
   <!-- =========================================================
        APPLICATION JAVASCRIPT
   ========================================================== -->
-  <script src="assets/portfolio.js?v=6"></script>
+  <script src="assets/portfolio.js?v=7"></script>
   <script>
     // ---------------------------------------------------------
     // 2. RENDER PORTFOLIO CARDS & DOMAIN LENS FILTERING
@@ -1220,7 +1220,7 @@
         { label: 'Look up your job: is it exposed to AI?', badge: 'TOOL', action: () => { window.location.href = 'research/ai-exposure/#explore'; } },
         { label: 'Copy Email: seifjaber97@gmail.com', badge: 'ACTION', action: () => { copyEmail(); closeCmdPalette(); } },
         { label: 'Filter: Applied AI & ML', badge: 'FILTER', action: () => { setFilter('ai'); document.getElementById('work-lab').scrollIntoView({ behavior: 'smooth' }); closeCmdPalette(); } },
-        { label: 'Filter: Technical SEO & Data', badge: 'FILTER', action: () => { setFilter('seo'); document.getElementById('work-lab').scrollIntoView({ behavior: 'smooth' }); closeCmdPalette(); } },
+        { label: 'Filter: SEO Strategy', badge: 'FILTER', action: () => { setFilter('seo'); document.getElementById('work-lab').scrollIntoView({ behavior: 'smooth' }); closeCmdPalette(); } },
         { label: 'Filter: Academic Research', badge: 'FILTER', action: () => { setFilter('research'); document.getElementById('work-lab').scrollIntoView({ behavior: 'smooth' }); closeCmdPalette(); } },
         ...PORTFOLIO_ITEMS.map(item => ({
           label: item.title,
