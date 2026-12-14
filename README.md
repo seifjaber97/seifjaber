@@ -24,3 +24,13 @@ My personal site: research, work and writing.
 4. Add its address to `sitemap.xml`.
 
 After changing a .css or .js file, raise the `?v=` number where the pages load it (e.g. `?v=3` → `?v=4`) so visitors get the new version.
+
+## Company logos (Experience page)
+
+Save each logo as a square PNG in `assets/logos/` with these names:
+ef.png, corvinus.png, altibbi.png, publicis.png, coalition.png, dbseer.png, jumshat.png.
+Until a file is there, the page shows the company's coloured initials instead.
+
+## Jobs and projects
+
+Both live in `assets/portfolio.js`: `PORTFOLIO_ITEMS` (project cards) and `CAREER_SPINE` (roles and milestones).

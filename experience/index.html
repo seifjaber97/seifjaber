@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience · Seif Jaber · SEO Manager at EF</title>
+  <meta name="description" content="Seif Jaber's career: SEO Manager at EF, Senior SEO Strategist at Publicis Groupe Hungary, Senior SEO Analyst at Coalition Technologies, and an MSc in Social Data Science at Corvinus University of Budapest." />
+  <link rel="canonical" href="https://seifjaber.com/experience/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Experience · Seif Jaber" />
+  <meta property="og:description" content="7+ years in SEO, from agency analyst to SEO Manager at EF." />
+  <meta property="og:url" content="https://seifjaber.com/experience/" />
+  <meta name="theme-color" content="#0B0D10" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0D10',
+            slateCard: '#13171F',
+            slateHover: '#181E29',
+            hairline: '#222834',
+            offWhite: '#F1F5F9',
+            mutedGray: '#94A3B8',
+            cyanNode: '#38BDF8',
+            emeraldMetric: '#10B981',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            glowCyan: '0 0 24px -4px rgba(56, 189, 248, 0.25)',
+            glowEmerald: '0 0 24px -4px rgba(16, 185, 129, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle Technical Grid Texture */
+    body {
+      background-color: #0B0D10;
+      color: #F1F5F9;
+      background-image:
+        linear-gradient(to right, rgba(34, 40, 52, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 40, 52, 0.35) 1px, transparent 1px);
+      background-size: 48px 48px;
+      background-position: top center;
+    }
+
+    /* Radial subtle ambient lighting */
+    .ambient-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08) 0%, rgba(16, 185, 129, 0.03) 35%, transparent 70%);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0D10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #222834;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Card transitions */
+    .portfolio-card {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease, opacity 0.25s ease;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+      background-color: #161B25;
+    }
+
+    /* Pulse indicator */
+    @keyframes pulseRing {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      70% { transform: scale(2); opacity: 0; }
+      100% { transform: scale(2); opacity: 0; }
+    }
+    .status-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #10B981;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Company logos in the career spine */
+    .company-logo {
+      position: relative;
+      flex: none;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.75rem;
+      border: 1px solid #222834;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .company-logo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #FFFFFF;
+      padding: 6px;
+    }
+    @media (max-width: 640px) {
+      .company-logo { width: 2.5rem; height: 2.5rem; border-radius: 0.625rem; font-size: 0.875rem; }
+    }
+
+    /* Modal fade */
+    .modal-backdrop {
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    /* =========================================================
+       CAREER SPINE TIMELINE (ROLES + INTERLEAVED ACHIEVEMENTS)
+    ========================================================== */
+    .career-spine {
+      position: relative;
+      padding-left: 2.75rem;
+    }
+
+    /* Continuous Vertical Gradient Rail */
+    .career-spine::before {
+      content: '';
+      position: absolute;
+      left: 0.9375rem;
+      top: 0.75rem;
+      bottom: 0.75rem;
+      width: 2px;
+      background: linear-gradient(
+        to bottom,
+        #38BDF8 0%,
+        #10B981 50%,
+        #A78BFA 100%
+      );
+      opacity: 0.6;
+    }
+
+    .spine-entry {
+      position: relative;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .spine-entry.hidden-node {
+      display: none;
+    }
+
+    /* Primary Role / Academic Node Marker */
+    .role-marker {
+      position: absolute;
+      left: -2.3125rem;
+      top: 1.5rem;
+      width: 1.125rem;
+      height: 1.125rem;
+      border-radius: 9999px;
+      background-color: #0B0D10;
+      border: 3px solid #38BDF8;
+      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.16);
+      z-index: 2;
+    }
+
+    .role-marker.domain-seo {
+      border-color: #10B981;
+      box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.16);
+    }
+
+    .role-marker.domain-research {
+      border-color: #A78BFA;
+      box-shadow: 0 0 0 5px rgba(167, 139, 250, 0.16);
+    }
+
+    /* Intermediate Achievement Node & Horizontal Dashed Branch */
+    .spine-achievement {
+      margin-left: 1.125rem;
+    }
+
+    .spine-achievement::before {
+      content: '';
+      position: absolute;
+      left: -2.875rem;
+      top: 50%;
+      width: 2.625rem;
+      height: 1px;
+      border-top: 1px dashed #334155;
+    }
+
+    .ach-marker {
+      position: absolute;
+      left: -3.1875rem;
+      top: 50%;
+      transform: translateY(-50%) rotate(45deg);
+      width: 0.625rem;
+      height: 0.625rem;
+      background-color: #10B981;
+      border: 2px solid #0B0D10;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.45);
+      z-index: 2;
+    }
+
+    .ach-card {
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .ach-card.clickable:hover {
+      transform: translateX(4px);
+      background-color: #181E29;
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    @media (max-width: 640px) {
+      .career-spine {
+        padding-left: 1.875rem;
+      }
+      .career-spine::before {
+        left: 0.5625rem;
+      }
+      .role-marker {
+        left: -1.8125rem;
+      }
+      .spine-achievement {
+        margin-left: 0.375rem;
+      }
+      .spine-achievement::before {
+        left: -1.625rem;
+        width: 1.5rem;
+      }
+      .ach-marker {
+        left: -1.9375rem;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-cyanNode/20 selection:text-cyanNode relative overflow-x-hidden">
+  <div class="ambient-glow pointer-events-none fixed inset-0 z-0"></div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="sticky top-0 z-40 w-full border-b border-hairline bg-obsidian/80 backdrop-blur-md">
+    <div class="flex w-full items-center justify-between px-4 py-3.5 sm:px-6 lg:px-10 2xl:px-16">
+      <!-- Custom Geometric SJ Monogram + Domain -->
+      <a href="../" class="group flex items-center gap-3 focus:outline-none">
+        <div class="relative flex h-9 w-9 items-center justify-center rounded-lg border border-hairline bg-slateCard transition-colors group-hover:border-cyanNode/60">
+          <!-- Custom Geometric SVG Monogram 'SJ' -->
+          <svg width="22" height="22" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- S geometric path -->
+            <path d="M12.5 6H6.5C5.67157 6 5 6.67157 5 7.5V12.5C5 13.3284 5.67157 14 6.5 14H11.5C12.3284 14 13 14.6716 13 15.5V20.5C13 21.3284 12.3284 22 11.5 22H5" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- J geometric path -->
+            <path d="M17.5 6H23V18.5C23 20.433 21.433 22 19.5 22C17.8 22 16.5 20.8 16.5 19.2" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Data node accent -->
+            <circle cx="23" cy="6" r="2" fill="#10B981"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-sm font-semibold tracking-tight text-offWhite sm:text-base">seifjaber.com</span>
+          <span class="font-mono text-[10px] uppercase tracking-wider text-mutedGray">SEO · AI · Data</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden items-center gap-7 md:flex">
+        <a href="../#work-lab" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Work &amp; Lab</a>
+        <a href="../#work-lab" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Research</a>
+        <a href="./" aria-current="page" class="text-sm font-medium text-offWhite">Experience</a>
+        <a href="#contact" class="text-sm font-medium text-mutedGray transition-colors hover:text-offWhite">Contact</a>
+      </nav>
+
+      <!-- Actions: Command Palette & Mobile Menu -->
+      <div class="flex items-center gap-2.5">
+        <a href="../research/ai-exposure/#explore" class="flex items-center gap-2.5 rounded-lg border border-hairline bg-slateCard px-3 py-1.5 text-xs text-mutedGray transition-all hover:border-cyanNode/50 hover:text-offWhite">
+          <svg class="h-3.5 w-3.5 text-cyanNode" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <span class="hidden sm:inline">Look up your job</span>
+          <span class="sm:hidden">Job lookup</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard p-2 text-mutedGray hover:text-offWhite md:hidden"
+          aria-label="Toggle Menu"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="hidden border-t border-hairline bg-obsidian/95 px-4 py-3 md:hidden">
+      <div class="flex flex-col space-y-2.5">
+        <a href="../#work-lab" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Work &amp; Lab</a>
+        <a href="../#work-lab" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Research</a>
+        <a href="./" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Experience</a>
+        <a href="#contact" class="mobile-link rounded-md px-2 py-1.5 text-sm text-mutedGray hover:bg-slateCard hover:text-offWhite">Contact</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="relative z-10 w-full px-4 sm:px-6 lg:px-10 2xl:px-16">
+    <section class="py-12 sm:py-16">
+      <p class="font-mono text-xs text-mutedGray"><a href="../" class="hover:text-offWhite">Home</a> / Experience</p>
+      <div class="mt-5 grid grid-cols-1 items-end gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyanNode">Experience</span>
+          <h1 class="mt-2 font-display text-4xl font-bold leading-tight tracking-tight text-offWhite sm:text-5xl sm:leading-[1.08]">
+            Career Spine <span class="text-cyanNode">&amp; key milestones.</span>
+          </h1>
+          <p class="mt-4 max-w-2xl text-base leading-relaxed text-mutedGray sm:text-lg">
+            From software engineering to agency SEO to leading SEO at EF, alongside an MSc in Social Data Science. Large nodes are roles and studies; diamond milestones are results and outputs. Click a milestone for the details.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-3 lg:col-span-5">
+          <div class="rounded-xl border border-hairline bg-slateCard p-4">
+            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">7+</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Years in SEO</p>
+          </div>
+          <div class="rounded-xl border border-hairline bg-slateCard p-4">
+            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">50+</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Market sites at EF</p>
+          </div>
+          <div class="rounded-xl border border-hairline bg-slateCard p-4">
+            <p class="font-display text-2xl font-bold text-offWhite sm:text-3xl">95%+</p>
+            <p class="mt-1 font-mono text-[10px] uppercase tracking-wider text-mutedGray sm:text-[11px]">Client retention</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t border-hairline py-12 sm:py-16">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <h2 class="font-display text-xl font-bold tracking-tight text-offWhite sm:text-2xl">Roles, studies &amp; milestones</h2>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Show">
+          <button type="button" data-tl-filter="all" class="tl-filter-btn active rounded-lg border border-cyanNode/60 bg-cyanNode/15 px-3.5 py-2 font-mono text-xs font-medium text-cyanNode transition-all">Full Spine</button>
+          <button type="button" data-tl-filter="role" class="tl-filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">Roles &amp; Education</button>
+          <button type="button" data-tl-filter="achievement" class="tl-filter-btn rounded-lg border border-hairline bg-slateCard px-3.5 py-2 font-mono text-xs font-medium text-mutedGray transition-all hover:border-cyanNode/40 hover:text-offWhite">Achievements Only</button>
+        </div>
+      </div>
+
+      <div id="careerTimeline" class="career-spine mt-10 max-w-6xl space-y-5" aria-label="Career and academic timeline"></div>
+    </section>
+
+
+    <footer id="contact" class="border-t border-hairline py-14">
+      <div class="rounded-2xl border border-hairline bg-slateCard p-6 sm:p-10">
+        <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
+          <div class="md:col-span-7">
+            <span class="font-mono text-xs uppercase tracking-widest text-emeraldMetric">03 // Connect</span>
+            <h2 class="mt-2 font-display text-2xl font-bold text-offWhite sm:text-3xl">
+              Let’s talk search, data, or AI and work.
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-mutedGray sm:text-base">
+              Working on SEO, data or how AI is changing jobs, or want to collaborate on research? Reach out directly.
+            </p>
+          </div>
+
+          <div class="flex flex-col items-start gap-3 md:col-span-5 md:items-end">
+            <button
+              type="button"
+              onclick="copyEmail()"
+              class="inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-offWhite px-5 py-3 font-mono text-xs font-semibold text-obsidian transition-all hover:bg-cyanNode md:w-auto"
+            >
+              <span>seifjaber97@gmail.com</span>
+              <span class="rounded bg-obsidian/10 px-1.5 py-0.5 text-[10px]">COPY</span>
+            </button>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1 font-mono text-xs text-mutedGray">
+              <a href="https://github.com/seifjaber97" target="_blank" rel="noopener noreferrer" class="rounded-md border border-hairline bg-obsidian px-3 py-1.5 transition-colors hover:border-cyanNode/50 hover:text-offWhite">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/seif-jaber/" target="_blank" rel="noopener noreferrer" class="rounded-md border border-hairline bg-obsidian px-3 py-1.5 transition-colors hover:border-cyanNode/50 hover:text-offWhite">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Colophon Bottom Bar -->
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-hairline/60 pt-6 font-mono text-xs text-mutedGray sm:flex-row">
+        <div>
+          © <span id="currentYear">2026</span> Seif Jaber · <span class="text-offWhite">seifjaber.com</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="detailModal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-hairline bg-slateCard p-6 shadow-2xl sm:p-8">
+      <!-- Close Button -->
+      <button
+        type="button"
+        id="closeModalBtn"
+        class="absolute right-5 top-5 rounded-lg border border-hairline bg-obsidian p-2 text-mutedGray transition-colors hover:border-cyanNode/50 hover:text-offWhite"
+        aria-label="Close modal"
+      >
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Modal Header Badges -->
+      <div id="modalBadges" class="flex flex-wrap items-center gap-2 pr-10"></div>
+
+      <!-- Modal Title & Key Metric -->
+      <h3 id="modalTitle" class="mt-3 font-display text-2xl font-bold text-offWhite sm:text-3xl"></h3>
+      <div class="mt-3 inline-flex items-center gap-2 rounded-lg border border-emeraldMetric/30 bg-emeraldMetric/10 px-3 py-1.5 font-mono text-xs font-semibold text-emeraldMetric">
+        <span>KEY OUTCOME:</span>
+        <span id="modalMetric"></span>
+      </div>
+
+      <!-- Structured Breakdown Grid -->
+      <div class="mt-6 space-y-5 border-t border-hairline pt-6">
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyanNode">01. The Question</h4>
+          <p id="modalProblem" class="mt-1.5 text-sm leading-relaxed text-mutedGray"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyanNode">02. Approach</h4>
+          <p id="modalMethod" class="mt-1.5 text-sm leading-relaxed text-mutedGray"></p>
+        </div>
+
+        <!-- Visual Chart / Metric Preview Box -->
+        <div id="modalChartBox" class="rounded-xl border border-hairline bg-obsidian p-4">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-mutedGray">Key Numbers</span>
+            <span id="modalChartLabel" class="font-mono text-[11px] text-emeraldMetric"></span>
+          </div>
+          <div id="modalVisualBars" class="mt-4 space-y-3"></div>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyanNode">03. Outcome</h4>
+          <p id="modalOutcome" class="mt-1.5 text-sm leading-relaxed text-offWhite"></p>
+        </div>
+
+        <!-- Academic BibTeX Section (Visible only for Research items) -->
+        <div id="bibtexSection" class="hidden rounded-xl border border-hairline bg-obsidian p-4">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs text-cyanNode">BibTeX Citation</span>
+            <button
+              type="button"
+              id="copyBibtexBtn"
+              class="rounded border border-hairline bg-slateCard px-2.5 py-1 font-mono text-[11px] text-offWhite transition-colors hover:border-cyanNode/60"
+            >
+              Copy BibTeX
+            </button>
+          </div>
+          <pre id="bibtexCode" class="mt-2.5 overflow-x-auto font-mono text-[11px] leading-relaxed text-mutedGray"></pre>
+        </div>
+      </div>
+
+      <!-- Modal Footer Links -->
+      <div id="modalFooterLinks" class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-hairline pt-5"></div>
+    </div>
+  </div>
+
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 flex translate-y-4 items-center gap-2.5 rounded-lg border border-emeraldMetric/40 bg-slateCard px-4 py-2.5 font-mono text-xs text-offWhite opacity-0 shadow-xl transition-all duration-300">
+    <span class="h-2 w-2 rounded-full bg-emeraldMetric"></span>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+
+  <script src="../assets/portfolio.js?v=5"></script>
+  <script>
+    // Mobile menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileMenuBtn.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileNav.classList.add('hidden')));
+
+    // Close the pop-up with Escape
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDetailModal(); });
+
+    renderCareerSpine('all');
+  </script>
+</body>
+</html>
