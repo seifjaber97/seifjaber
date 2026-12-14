@@ -276,6 +276,23 @@
         left: -1.9375rem;
       }
     }
+    /* Skill network (hero) */
+    #skillNet .sn-link{stroke:#94A3B8;stroke-width:1;transition:opacity .35s}
+    #skillNet .sn-node{cursor:pointer;transition:opacity .35s;outline:none}
+    #skillNet .sn-dot{stroke-width:2;fill-opacity:.95}
+    #skillNet .sn-hub .sn-dot{fill-opacity:.25;stroke-width:2.5}
+    #skillNet .sn-ring{fill:none;stroke-width:1.5}
+    #skillNet .sn-label{font-family:"JetBrains Mono",monospace;font-size:10.5px;fill:#CBD5E1;paint-order:stroke;stroke:#0E1218;stroke-width:3px;stroke-linejoin:round}
+    #skillNet .sn-hub .sn-label{font-family:"Space Grotesk",sans-serif;font-size:12.5px;font-weight:700;fill:#F1F5F9}
+    #skillNet .sn-me{font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:700;fill:#F1F5F9;text-anchor:middle;pointer-events:none}
+    #skillNet.sn-small .sn-label{font-size:9.5px}
+    #skillNet.sn-small .sn-hub .sn-label{font-size:11px}
+    #skillNet .sn-node:focus-visible .sn-dot{stroke:#fff}
+    #skillNet .sn-step{width:14px;height:5px;border-radius:9999px;background:#222834;transition:background .3s}
+    #skillNet .sn-step.on{background:rgba(56,189,248,.45)}
+    #skillNet .sn-step.now{background:#38BDF8}
+    #skillNet .sn-fade{animation:snFade .5s ease}
+    @keyframes snFade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
     /* Experience page: results, tools, gallery */
     .result-card{border:1px solid #222834;background:#13171F;border-radius:.75rem;padding:1.25rem 1.25rem 1.1rem;display:flex;flex-direction:column}
     .result-num{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:2.25rem;line-height:1.05;color:#38BDF8;letter-spacing:-.02em}
@@ -373,11 +390,13 @@
     <!-- HERO -->
     <section class="py-12 sm:py-16">
       <p class="font-mono text-xs text-mutedGray"><a href="../" class="hover:text-offWhite">Home</a> / Experience</p>
-      <div class="mt-5 flex flex-wrap gap-2">
+      <div class="mt-5 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center xl:gap-14">
+        <div class="lg:col-span-6">
+          <div class="flex flex-wrap gap-2">
         <span class="inline-flex items-center gap-2 rounded-md border border-emeraldMetric/30 bg-emeraldMetric/10 px-2.5 py-0.5 font-mono text-[11px] text-emeraldMetric"><span class="status-pulse relative h-1.5 w-1.5 rounded-full bg-emeraldMetric"></span>Open to Head of SEO and AI-in-search roles</span>
         <span class="rounded-md border border-hairline bg-slateCard px-2.5 py-0.5 font-mono text-[11px] text-mutedGray">Budapest · Arabic &amp; English</span>
       </div>
-      <h1 class="mt-5 max-w-5xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-offWhite sm:text-6xl">
+      <h1 class="mt-5 max-w-5xl font-display text-4xl font-bold leading-[1.08] tracking-tight text-offWhite sm:text-5xl 2xl:text-6xl">
         I'm Seif. Search is changing fast, <span class="text-cyanNode">and I'm building for what comes next.</span>
       </h1>
       <p class="mt-5 max-w-3xl text-base leading-relaxed text-mutedGray sm:text-lg">
@@ -390,6 +409,39 @@
         </a>
         <a href="#contact" class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard px-5 py-3 font-mono text-xs font-medium text-offWhite transition-colors hover:border-cyanNode/50">Get in touch</a>
         <a href="https://www.linkedin.com/in/seif-jaber/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-lg border border-hairline bg-slateCard px-5 py-3 font-mono text-xs font-medium text-offWhite transition-colors hover:border-cyanNode/50">LinkedIn ↗</a>
+      </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div id="skillNet" class="relative overflow-hidden rounded-2xl border border-hairline bg-slateCard/60 shadow-glowCyan">
+            <div class="flex items-center justify-between gap-2 border-b border-hairline px-4 py-2.5">
+              <span class="whitespace-nowrap font-mono text-[10px] uppercase tracking-widest text-cyanNode">Skill network<span class="hidden sm:inline"> · my story</span></span>
+              <div class="flex shrink-0 gap-1.5 whitespace-nowrap">
+                <button type="button" data-net="play" class="rounded-md border border-cyanNode/50 bg-cyanNode/10 px-2.5 py-1 font-mono text-[11px] text-cyanNode transition-colors hover:bg-cyanNode hover:text-obsidian">▶ Play story</button>
+                <button type="button" data-net="all" class="rounded-md border border-hairline bg-obsidian px-2.5 py-1 font-mono text-[11px] text-mutedGray transition-colors hover:text-offWhite">Explore all</button>
+              </div>
+            </div>
+            <div class="relative">
+              <svg class="block h-[380px] w-full touch-none select-none sm:h-[420px]" role="img" aria-label="Network of Seif's skills, grouped into SEO strategy, AI and automation, data and research, and leadership"></svg>
+              <div data-net="tip" class="pointer-events-none absolute hidden w-60 rounded-lg border border-hairline bg-obsidian/95 px-3 py-2.5 shadow-xl"></div>
+            </div>
+            <div class="border-t border-hairline px-4 py-3">
+              <div data-net="cap" class="min-h-[4.6rem]">
+                <span data-net="when" class="font-mono text-[10px] uppercase tracking-wider text-emeraldMetric"></span>
+                <p data-net="title" class="font-display text-sm font-bold text-offWhite"></p>
+                <p data-net="text" class="mt-0.5 text-xs leading-relaxed text-mutedGray"></p>
+              </div>
+              <div class="mt-2 flex items-center justify-between gap-3">
+                <div data-net="dots" class="flex gap-1"></div>
+                <div class="flex shrink-0 gap-x-2 whitespace-nowrap font-mono text-[10px] text-mutedGray sm:gap-x-3">
+                  <span><span class="inline-block h-2 w-2 rounded-full" style="background:#10B981"></span> SEO</span>
+                  <span><span class="inline-block h-2 w-2 rounded-full" style="background:#38BDF8"></span> AI</span>
+                  <span><span class="inline-block h-2 w-2 rounded-full" style="background:#A78BFA"></span> Data</span>
+                  <span><span class="inline-block h-2 w-2 rounded-full" style="background:#FBBF24"></span> Lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -797,6 +849,7 @@
 
 
   <script src="../assets/portfolio.js?v=7"></script>
+  <script src="../assets/skills-network.js?v=1"></script>
   <script>
     // Mobile menu
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
